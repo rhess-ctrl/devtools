@@ -193,7 +193,7 @@ importers:
         version: 0.11.17(typescript@5.9.3)(yaml@2.9.1)
       '@pencil.dev/cli':
         specifier: ^0.2.9
-        version: 0.2.9(@anthropic-ai/sdk@1.20.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(supports-color@5.5.0)(zod@4.6.7))(@types/node@26.6.12)(zod@4.6.7)
+        version: 0.2.9(@anthropic-ai/sdk@1.22.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(supports-color@5.5.0)(zod@4.6.7))(@types/node@26.6.12)(zod@4.6.7)
       '@socketsupply/socket':
         specifier: 0.5.4
         version: 0.5.4
@@ -267,8 +267,8 @@ importers:
         specifier: 3.10.3
         version: 3.10.3
       rollup:
-        specifier: 4.71.0
-        version: 4.71.0
+        specifier: 5.0.2
+        version: 5.0.2
       serve:
         specifier: 14.2.8
         version: 14.2.8(supports-color@5.5.0)
@@ -285,8 +285,8 @@ importers:
         specifier: 4.1.0
         version: 4.1.0
       vercel:
-        specifier: 69.1.0
-        version: 69.1.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(rollup@4.71.0)(supports-color@5.5.0)
+        specifier: 69.4.0
+        version: 69.4.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(rollup@5.0.2)(supports-color@5.5.0)
       wait-on:
         specifier: 9.5.1
         version: 9.5.1(debug@4.4.3(supports-color@5.5.0))(supports-color@5.5.0)
@@ -296,60 +296,60 @@ importers:
 
 packages:
 
-  '@anthropic-ai/claude-agent-sdk-darwin-arm64@0.3.346':
-    resolution: {integrity: sha512-dgpZvJPNB1QwztBSXsibH6nCFCc/XqT5+VI+GFxXle87+dU3HsWCSfA4aRPDkZnNxNBP1JQgnYJPfcNAjhmxLA==}
+  '@anthropic-ai/claude-agent-sdk-darwin-arm64@0.3.349':
+    resolution: {integrity: sha512-utNk+0+yp3bZJJgCfu4OMlMQpg2NLDjtOUg1NB1zIs/b2r/oeEki89GnYPLZ02QZElQSruCrvwEnpc10tVnWug==}
     cpu: [arm64]
     os: [darwin]
 
-  '@anthropic-ai/claude-agent-sdk-darwin-x64@0.3.346':
-    resolution: {integrity: sha512-0lTc7hpaeb0kZxQJb/TkLx3FBwwwPYZsPsKpGbDgGtZDB2nAt2Eae/+EFnv8E8GD48sCpermub6QVqlB1qisvA==}
+  '@anthropic-ai/claude-agent-sdk-darwin-x64@0.3.349':
+    resolution: {integrity: sha512-gcmBc1PzgLE+uuEH2LqrV2SHLtvPgj3rBmyp1c3QXWsBKBjmaOh4HlSWcJ2W0zU9wf8YnaJXe1cGf/TOv7UffA==}
     cpu: [x64]
     os: [darwin]
 
-  '@anthropic-ai/claude-agent-sdk-linux-arm64-musl@0.3.346':
-    resolution: {integrity: sha512-RbXYXpflQlVmfhHOV+Ze5gGRuiKqwEi3AMKxMc9kjsWwYKzhlMPvCATAoon1olvqNpJbsV0l19/R1YWlO4V1QA==}
+  '@anthropic-ai/claude-agent-sdk-linux-arm64-musl@0.3.349':
+    resolution: {integrity: sha512-fTkmWlz0D1K7yLpg3ANtS+XJVXUoNXgPUJDcCqxVeQREYKJncMNMUbJybhHB2YrPKUyo3RgyoEx7nqMLAW2xqg==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@anthropic-ai/claude-agent-sdk-linux-arm64@0.3.346':
-    resolution: {integrity: sha512-KSK8+Ca6nPWW7FzmM49Q/G7xr62HOdz/cNZXQldhx0+xzOPx++mGGJpBOJo7dGQmWTbhJIcLb8t6SyUudqV2vg==}
+  '@anthropic-ai/claude-agent-sdk-linux-arm64@0.3.349':
+    resolution: {integrity: sha512-J/7wh9mneHhUuelZ57NXynAZLmyYbSJcXr5sdQTm6Id+edzxyzel1z5yiQI9cQFiKIijnxSAiOabfj2xF6YBRg==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@anthropic-ai/claude-agent-sdk-linux-x64-musl@0.3.346':
-    resolution: {integrity: sha512-xmrdS5xDrXi22NYGnBMm+uWajmii9RKnylxG9bQkxGStjhPWv4jOCVNKv5Gw822N/A91kjABLWgPQORXQLSP6g==}
+  '@anthropic-ai/claude-agent-sdk-linux-x64-musl@0.3.349':
+    resolution: {integrity: sha512-LdoLiLKfDHRLBxMZNd+HQURclOAB4+5jwCnKuc4ns0dNyY6AvYEqpjTkTn5cCBBlZQxxH6NnXZfLVeN5Qa2uKw==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@anthropic-ai/claude-agent-sdk-linux-x64@0.3.346':
-    resolution: {integrity: sha512-Ow0f4RksQnKRG1zPh9nevFpmY+fn8Z+VOaHAy6z7AB8TZF7qb0UVSaxrrpBnPcJHdigYEXNr9Q71RRjDQWZ86w==}
+  '@anthropic-ai/claude-agent-sdk-linux-x64@0.3.349':
+    resolution: {integrity: sha512-NhtT1KWaVQH+si7cjV3mX+WfpTT5j+zbfLDxgFXYkIznzvaLE+EPgpOZF22RvqCCT7t+/Mnh9ILT4hMlKpvD9w==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@anthropic-ai/claude-agent-sdk-win32-arm64@0.3.346':
-    resolution: {integrity: sha512-5tNmIIIiF8WrBMXt4t6VZG4iR/XuQ4aSnpARX+knObQ1bw/7bZsaIl5vtiiyS3HutuAHvLWwk5Rj/Kv6DEDL8g==}
+  '@anthropic-ai/claude-agent-sdk-win32-arm64@0.3.349':
+    resolution: {integrity: sha512-ZvQbN7wL+7UrLFJucVJfAU6yeSdYNZiF5DC867qH6SomLi11fnw/q8YnYYTvlFj/cFCTNWW50Q60pZfyWGKFRg==}
     cpu: [arm64]
     os: [win32]
 
-  '@anthropic-ai/claude-agent-sdk-win32-x64@0.3.346':
-    resolution: {integrity: sha512-tYSWg3jXclYsZMFszL03jt7MqnF4wRnu4tdqLoeAfJ7x+zLMZbR8QHkbU2I61vppWgAFRnDCb9O989C+zb8paQ==}
+  '@anthropic-ai/claude-agent-sdk-win32-x64@0.3.349':
+    resolution: {integrity: sha512-6+UgPMGBN3zBHdmk2pRehepW5hclEkDNjJtbZvDk6rslmw8P093abe9yz6IA1ptVD8Qqg7xr2u6v/6ZevpuBhg==}
     cpu: [x64]
     os: [win32]
 
-  '@anthropic-ai/claude-agent-sdk@0.3.346':
-    resolution: {integrity: sha512-WLrQu0V0WxareDXVlzk352Cv7Vmuri4GGyUIf1doTs9PfdIuk4zhbN6XzVbrNMJ0KIVIx6te/Fk0QcmPkCx0AQ==}
+  '@anthropic-ai/claude-agent-sdk@0.3.349':
+    resolution: {integrity: sha512-/p2ZEilHS4QD9ZdlQGJ7TDUxaVf2t0DgK4tIzIHI4U/Ei3Lup1xCjMHUh7IzlTkAoJPFoxtQVSo6A3/wkcJNeg==}
     engines: {node: '>=18.14.0'}
     peerDependencies:
       '@anthropic-ai/sdk': '>=0.93.0'
       '@modelcontextprotocol/sdk': ^1.29.0
       zod: ^4.0.0
 
-  '@anthropic-ai/sdk@1.20.0':
-    resolution: {integrity: sha512-+PVwSJ2XXWG53wqqq0Wqr2s45t3Pk3vqAFvHLuAEJbjyw0kCZwwJcvBZZ8QGRUWv+5D2yn3T9N2rCUBTnoWESA==}
+  '@anthropic-ai/sdk@1.22.0':
+    resolution: {integrity: sha512-tZtRGKEw0dNh9OSwvsAwwZ18QYmSLfHQEDc4sTWfqpe0LfU5Qk2MUj7FvO9zFA5n+XigfpZOLvy0+44Mobxj5g==}
     hasBin: true
     peerDependencies:
       zod: ^3.25.0 || ^4.0.0
@@ -361,16 +361,16 @@ packages:
     resolution: {integrity: sha512-bVzyKzEpIwqjihBU/aUzt1LQckJuHK0agd3/ITdXhPUYculrc6K1/K7H+XG4rwjXtg+ikT3PM05V1MVYWiIvQw==}
     engines: {node: '>=18.14.1'}
 
-  '@babel/code-frame@7.29.17':
-    resolution: {integrity: sha512-IdlVpcDeoDATtN2cfmnVk0A4XJKhu7SlpGuSaiOFdko09YC1MD07WokWUSEdw5R2o4o8VObX2LzViQW6VXnzkA==}
+  '@babel/code-frame@7.29.20':
+    resolution: {integrity: sha512-ftjFDL2cqMzvvK/x59SijatQjZM4E3T3bPdE7SyLerjEKvoVwQ6KZHGNqadPM75GWCIWNf6oH5HhF+0zP1bVIA==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/helper-validator-identifier@7.29.17':
-    resolution: {integrity: sha512-AG+olLB+teKhkQ2WYJeaZqJwNLjtWTz1waQIP/tEYITzVzpdHLP7IXx2c/bH2JTsNCgvWlkqdCv91xcb8lul8Q==}
+  '@babel/helper-validator-identifier@7.29.20':
+    resolution: {integrity: sha512-k1kpe/n+l8pQW3pgxjRZQbnesfk1DSQpVV7pQ98VEe0EtK4LD79cFg576z6epzA/5WsKv5Gm866TD2tkH2+kvA==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/runtime@7.29.19':
-    resolution: {integrity: sha512-+JezpAGYSxs8/Yd+4fNxF/LkLzqd/YXn6RGpTsU4peX1EhXkUUYJ/A4fgEDh74BRCaznV/1jaN7ovUS+xN/Hbg==}
+  '@babel/runtime@7.29.20':
+    resolution: {integrity: sha512-Q7uQeXR2XfuvErVZpkPQR71QDIuQ7jNCDgERD8JWLWyREcNj3MGHnt8DMstJPlCnwx5SwNcDsg7ZB/5GqcW+LQ==}
     engines: {node: '>=6.9.0'}
 
   '@bluwy/giget-core@0.1.7':
@@ -422,187 +422,187 @@ packages:
     resolution: {integrity: sha512-cEuwn8r4NbEtkmC9uJlvXWn0sXw2dereWYdybD8z3sHt9npVvR/07tnwgZWBY/tnL1TN892tPqObd2FLdBe7OQ==}
     engines: {node: '>=22.18.0'}
 
-  '@cspell/dict-ada@4.1.1':
-    resolution: {integrity: sha512-E+0YW9RhZod/9Qy2gxfNZiHJjCYFlCdI69br1eviQQWB8yOTJX0JHXLs79kOYhSW0kINPVUdvddEBe6Lu6CjGQ==}
+  '@cspell/dict-ada@4.1.2':
+    resolution: {integrity: sha512-2RT23Ivf1DEgp2EITymZZj4b2rrfbmVKzSqgqrryN8dwz/+JCvIku1v/DFQzMbpYUwufLUEBdu+h6cq005Q6yA==}
 
-  '@cspell/dict-al@1.1.1':
-    resolution: {integrity: sha512-sD8GCaZetgQL4+MaJLXqbzWcRjfKVp8x+px3HuCaaiATAAtvjwUQ5/Iubiqwfd1boIh2Y1/3EgM3TLQ7Q8e0wQ==}
+  '@cspell/dict-al@1.1.2':
+    resolution: {integrity: sha512-kBp4D7LZH33BTZy9qAuHAIKj6I3MknQ00iDOviEsWkYHrtdpRdNgDPgdyuIwHG9lU9h84uG8PmFCw8YPS8hgXw==}
 
-  '@cspell/dict-aws@4.0.17':
-    resolution: {integrity: sha512-ORcblTWcdlGjIbWrgKF+8CNEBQiLVKdUOFoTn0KPNkAYnFcdPP0muT4892h7H4Xafh3j72wqB4/loQ6Nti9E/w==}
+  '@cspell/dict-aws@4.0.18':
+    resolution: {integrity: sha512-WacHPCGPjfwwZ1qmb1rQ5NfBnFNd3mAfHkXk2PVG1BJkDxxYJxgRdF7TMBoHtB99knlWEaGX572LyUOusOE2gQ==}
 
-  '@cspell/dict-bash@4.2.3':
-    resolution: {integrity: sha512-ljUZoKHbDqw5Sx0qpL2qTUlmkmr+vhZH/sCNrNaBZKTbdgiswErSnIF1jRbGmEitJNxHRHWsuZyVgnTGfVO1Yw==}
+  '@cspell/dict-bash@4.2.4':
+    resolution: {integrity: sha512-UTN4C8/e8lafRCjtD7xd6z1CJMqemW3YOByGgGuPUg3OPV3SPzPgNNu3YWHxOnnGovGK5+B5oYeUWn1pGpvq6w==}
 
-  '@cspell/dict-companies@3.2.14':
-    resolution: {integrity: sha512-3EeCXEjd6ocbKNEHsPHViHJrDduJsVo9ixr0EMrzUO6OVCXlLSCLosDUzeANQidu/u6WA1ln63uRJ9fAGAKHzw==}
+  '@cspell/dict-companies@3.2.15':
+    resolution: {integrity: sha512-v6haYDyoK3qDJZ948MdmGeteM3/cXh0F91kW8N++ALoDHa36I8AuS37XNpLFxrgUwR+7zRJIl3EP9CqjIBxwmA==}
 
-  '@cspell/dict-cpp@7.2.1':
-    resolution: {integrity: sha512-3H/WCyYuI59AaCbHcgL3gSQV4oI4yaNZM4EjXJeeoAMKw1tg0+TdXWG+Vpk8vdOJYlbQv59vXA8n2r0oEfdfmA==}
+  '@cspell/dict-cpp@7.2.3':
+    resolution: {integrity: sha512-sz8DATx2jRZBJ+ywZRPuHrYZpTbDs+lnsIsgUKHJHMhtUOvVmX7uRvt3QLyHcfMSyucE5PETO3QKz9ZZPlRIVQ==}
 
-  '@cspell/dict-cryptocurrencies@5.0.5':
-    resolution: {integrity: sha512-R68hYYF/rtlE6T/dsObStzN5QZw+0aQBinAXuWCVqwdS7YZo0X33vGMfChkHaiCo3Z2+bkegqHlqxZF4TD3rUA==}
+  '@cspell/dict-cryptocurrencies@5.0.6':
+    resolution: {integrity: sha512-Kb8l7hl/RwXwl5Cm+Jlt7VgKDAoj7t7HHP/WKBU5yFIpIg60+kyDEw3ENfTQLxHzbzqLMElL2cdDvYh1Q2eiKA==}
 
-  '@cspell/dict-csharp@4.0.8':
-    resolution: {integrity: sha512-qmk45pKFHSxckl5mSlbHxmDitSsGMlk/XzFgt7emeTJWLNSTUK//MbYAkBNRtfzB4uD7pAFiKgpKgtJrTMRnrQ==}
+  '@cspell/dict-csharp@4.0.9':
+    resolution: {integrity: sha512-YUB0O1zJQwtkwKDOleQ95uaZoIRbToN3mv1n1fOa/kwJ1Zyr1NvFcyeadgh5TGvOBKxinGZWt1Xk9nrSZb2B4w==}
 
-  '@cspell/dict-css@4.1.2':
-    resolution: {integrity: sha512-+ylGoKdwZ2sVOCOnU2Eq5wDZx+RaVX3HoKyNHGGsFvhSw6IidQ6tH/mAPKBDofViHJoWCPNlklE0lTr6MDG3QA==}
+  '@cspell/dict-css@4.1.4':
+    resolution: {integrity: sha512-loiu2Pi0EVjmKTqutfB6J7QYEjYYYLPiLJ/krjELE+rx8iMdT3qzRoX2TwU2r1qGBcYLhJ2v59Yq8X87kaNzmQ==}
 
-  '@cspell/dict-dart@2.3.2':
-    resolution: {integrity: sha512-sUiLW56t9gfZcu8iR/5EUg+KYyRD83Cjl3yjDEA2ApVuJvK1HhX+vn4e4k4YfjpUQMag8XO2AaRhARE09+/rqw==}
+  '@cspell/dict-dart@2.3.3':
+    resolution: {integrity: sha512-JXQP1m2YUF527v7Prx6OsCyhmyCF1J8AXSTrUe/p54V64VtsnmLdJpKadpMiBSt6ugMwOcv352Ga6wfALSE1rw==}
 
-  '@cspell/dict-data-science@2.0.17':
-    resolution: {integrity: sha512-6KuM1tXc1PROGu2VJjRMIkFI3lf/1c3ReFqbjV148m5w8SwNVej4Jp6nJa2f64xyaR5Z+LSRTr5RvDDJVovP8A==}
+  '@cspell/dict-data-science@2.0.18':
+    resolution: {integrity: sha512-0oXBakdUlfscp16KId9d7YYh5Pz+C9fArgjneLjerKaKqDXuQN8byDfi8t36rMyptdFz11mnmHjKr7RuT054LA==}
 
-  '@cspell/dict-django@4.1.7':
-    resolution: {integrity: sha512-94LIxiF/StBTxDkmBhi1eoOX9D/B7gk6pabBvIZFh0gmREAU6ESqU2Wv/RfGARdueMQMPfOJka+vbtL4yKv0oA==}
+  '@cspell/dict-django@4.1.8':
+    resolution: {integrity: sha512-kHUbQMCREkxZDFvEtqm2BD0jbZ2YiUCwFjDOajSp0tGg0PZXh0KPPE37kxjoAaABRL03vFVhtNb0nUCO+eQ9tg==}
 
-  '@cspell/dict-docker@1.1.17':
-    resolution: {integrity: sha512-OcnVTIpHIYYKhztNTyK8ShAnXTfnqs43hVH6p0py0wlcwRIXe5uj4f12n7zPf2CeBI7JAlPjEsV0Rlf4hbz/xQ==}
+  '@cspell/dict-docker@1.1.18':
+    resolution: {integrity: sha512-o1ol+819+nJzC9qNHr9WUZA40W3dTntjUWgl5pofvvc4JpIs1qfUg8aqcDx2CHR0w1Xg6/+nL1VV0lREz4lzKg==}
 
-  '@cspell/dict-dotnet@5.0.15':
-    resolution: {integrity: sha512-j2MUKPlzMeDy/mnb1EjmtkX8e6VzZdw60Qyf6vPlp7WZhUwwp2LBlKOWx7+hASjP6k4a0nDpmn77G+4upxvbZA==}
+  '@cspell/dict-dotnet@5.0.17':
+    resolution: {integrity: sha512-/uKoy+ufycBsHqdUZJTlguos8RGbl51X4Hwvst2igqQyIal7aJ6RikPxRhGPxGUCMELWXJYmszb6vufuK27c5w==}
 
-  '@cspell/dict-elixir@4.0.8':
-    resolution: {integrity: sha512-CyfphrbMyl4Ms55Vzuj+mNmd693HjBFr9hvU+B2YbFEZprE5AG+EXLYTMRWrXbpds4AuZcvN3deM2XVB80BN/Q==}
+  '@cspell/dict-elixir@4.0.9':
+    resolution: {integrity: sha512-ccORmMaZUpN2tGAWgURJqerIsvA+aOzTX6dmRSsEzBrcGDQ5U4v8gYaman1gP1b87OzG9skPKbVFHyYJMoAUvw==}
 
-  '@cspell/dict-en-common-misspellings@2.2.7':
-    resolution: {integrity: sha512-hZhLJ8QEXNkKXz0GyUXCD0DCp0V7+DtnGNfide0SUWdSNZK8bAWugBc/d2SJYx6jEXnJu6TxGT9KUAdEeYrbQQ==}
+  '@cspell/dict-en-common-misspellings@2.2.10':
+    resolution: {integrity: sha512-fhxKy5tFOOms6TVvwU6CnpIX1nHufIblZApecJzqGzUn/RykABvUeeOnMnQ152drgPGhJoVJuwfvGwAg7VAfQg==}
 
-  '@cspell/dict-en-gb-mit@3.1.32':
-    resolution: {integrity: sha512-bEASyTAzXLowmFWrZIJjeAeCpY9g3jcYDO3tVyFDL/UaAuz0UvCVgOEyg+Ym7bclijqvXmj0xXOD/cW2XWG8iw==}
+  '@cspell/dict-en-gb-mit@3.1.35':
+    resolution: {integrity: sha512-gqlbXOPqdTMbJD6ldII9pvvf+ZLAq2as2+G1seudyc2UaltvZUyNw/mWtxgAGTKpielj1Q+kVfpbxnPTEHygYg==}
 
-  '@cspell/dict-en_us@4.4.43':
-    resolution: {integrity: sha512-RK0zfFXSPi0G/zmV9YgUhS2xw9eTV/8DtQ+ouLIiRZ8ejWRt2zhAonu5di+qmIhzhQ62fg7d3tMz3WwRy82yJA==}
+  '@cspell/dict-en_us@4.4.46':
+    resolution: {integrity: sha512-oXrOpqA/ZOOFmYvziz1X7Rv2qLrHxkGly5gEd9IRcUX53hdfZiHyzoLtCTgQJLWR5X0rQma1r752XBiwLszXEA==}
 
-  '@cspell/dict-filetypes@3.0.18':
-    resolution: {integrity: sha512-yU7RKD/x1IWmDLzWeiItMwgV+6bUcU/af23uS0+uGiFUbsY1qWV/D4rxlAAO6Z7no3J2z8aZOkYIOvUrJq0Rcw==}
+  '@cspell/dict-filetypes@3.0.19':
+    resolution: {integrity: sha512-ITW7RMCx0iiT0qoE3NsLSRh20E670ISP6CJ8u3lmOqyQvMpKlxygmikXfPKKMd7vub93Qp0iyR87BTZP1OGqAg==}
 
-  '@cspell/dict-flutter@1.1.1':
-    resolution: {integrity: sha512-UlOzRcH2tNbFhZmHJN48Za/2/MEdRHl2BMkCWZBYs+30b91mWvBfzaN4IJQU7dUZtowKayVIF9FzvLZtZokc5A==}
+  '@cspell/dict-flutter@1.1.2':
+    resolution: {integrity: sha512-jdCaH6FTOdk6Rxv1q5EobJJn3ocZTkHzjui1BMlfzNwnh6RPUBGxUREL2xE6h8bW9dL7IVGj0wqcnd4r6Mi+dA==}
 
-  '@cspell/dict-fonts@4.0.6':
-    resolution: {integrity: sha512-aR/0csY01dNb0A1tw/UmN9rKgHruUxsYsvXu6YlSBJFu60s26SKr/k1o4LavpHTQ+lznlYMqAvuxGkE4Flliqw==}
+  '@cspell/dict-fonts@4.0.7':
+    resolution: {integrity: sha512-guvR/J9R86YDksO09tiNOOQNAXFeMug8G/0jM4snsdADyG/Qb3cHE1zP6ETvw4ktUqCsN3LruDDbuhwvABOWEg==}
 
-  '@cspell/dict-fsharp@1.1.1':
-    resolution: {integrity: sha512-imhs0u87wEA4/cYjgzS0tAyaJpwG7vwtC8UyMFbwpmtw+/bgss+osNfyqhYRyS/ehVCWL17Ewx2UPkexjKyaBA==}
+  '@cspell/dict-fsharp@1.1.2':
+    resolution: {integrity: sha512-dTlfaTjsPtOEcKbuN3vJptJGVaCsr6Izh8zh8I62uF59ozwPy/uLapSq8GbOWKkJnLDSoNJj2kZAvtvD0KCjYA==}
 
-  '@cspell/dict-fullstack@3.2.9':
-    resolution: {integrity: sha512-diZX+usW5aZ4/b2T0QM/H/Wl9aNMbdODa1Jq0ReBr/jazmNeWjd+PyqeVgzd1joEaHY+SAnjrf/i9CwKd2ZtWQ==}
+  '@cspell/dict-fullstack@3.2.11':
+    resolution: {integrity: sha512-vL8v7BOFUQdGrQ4OBgvYBZ7qGmOG1KG48SH0828bUodBx2CQ3x8Y5DOObhBZ3256+q/dx70HoUd1FQNBO5tRUA==}
 
-  '@cspell/dict-gaming-terms@1.1.3':
-    resolution: {integrity: sha512-hLGzd/f+KX5B/5YxAXuQi4DYEfu6IKudtNFO/Nima3JLXD+8Xn+d0q6VdaBxkWVhGYlzow9o+dce+S9mNtgpMg==}
+  '@cspell/dict-gaming-terms@1.1.5':
+    resolution: {integrity: sha512-SrS8qr3yiZ9g0XjbssorRnMcQlb0AYhi95NbRZUoPxcx7JjTpaFvUVWpGAFwr838wvO4/xC1vLIPHl51ExIcrA==}
 
-  '@cspell/dict-git@3.1.1':
-    resolution: {integrity: sha512-XvuGVYj9YEu4EzntqyhH8XlTRyy57C6j8oxkIbUQfR2UYzxZGAP77XHl7qY7eC/40r/haDwnBaccyFR6BRmUCg==}
+  '@cspell/dict-git@3.1.4':
+    resolution: {integrity: sha512-8OXOm+9MufCUrn06fkOiU7d8UakmJKD47NfZtsT05PpEZDdKfF409efOtzUJVVnAJhACOWdC1yPcTyFkoebOVA==}
 
-  '@cspell/dict-golang@6.0.30':
-    resolution: {integrity: sha512-GSRjlql6o/exczHcPF7y7Xo5J4uH9q4Ct5MGnzEqAufQrctk48CC9S/4N94f/Hq+fr25RhiFfqMrsv+sxLZ7pA==}
+  '@cspell/dict-golang@6.0.31':
+    resolution: {integrity: sha512-5HKTXrJX8hq+UIosubeYL3kXhyZ0wJvYLNLcBYO+UAePg9fbtIIe9GSux55vJfA2MtN1kYK3j2dNdo2GXwR79Q==}
 
-  '@cspell/dict-google@1.0.9':
-    resolution: {integrity: sha512-biL65POqialY0i4g6crj7pR6JnBkbsPovB2WDYkj3H4TuC/QXv7Pu5pdPxeUJA6TSCHI7T5twsO4VSVyRxD9CA==}
+  '@cspell/dict-google@1.0.10':
+    resolution: {integrity: sha512-5viwsFPqMxPzhISqS/HoNMTbMs9/sUFG8eP2ye+zcP30unO8KFnTADjbXgoZVx0bigpQRbbbTBrkJQoJdoklBg==}
 
-  '@cspell/dict-haskell@4.0.6':
-    resolution: {integrity: sha512-ib8SA5qgftExpYNjWhpYIgvDsZ/0wvKKxSP+kuSkkak520iPvTJumEpIE+qPcmJQo4NzdKMN8nEfaeci4OcFAQ==}
+  '@cspell/dict-haskell@4.0.7':
+    resolution: {integrity: sha512-UvuqGovKeN8nYENfElSTYLuJO4/8uIYojd1mMCWVNEXfsANb+tzVPt7FJ0B3TvNc3/FDCLCGqoO1obhVndAv3w==}
 
-  '@cspell/dict-html-symbol-entities@4.0.5':
-    resolution: {integrity: sha512-429alTD4cE0FIwpMucvSN35Ld87HCyuM8mF731KU5Rm4Je2SG6hmVx7nkBsLyrmH3sQukTcr1GaiZsiEg8svPA==}
+  '@cspell/dict-html-symbol-entities@4.0.6':
+    resolution: {integrity: sha512-o/H5VJgxV6Aa3TzPjj/F0NkBTD/2MfFeuqjIiDJe5m+5MaQMCynENvWFKV+cWKmwsr2Z/F/6j0p3pXFY2ez9Ig==}
 
-  '@cspell/dict-html@4.0.16':
-    resolution: {integrity: sha512-9B6/Cpb5YVcYgsEAlKudun1yd4ONllYS/ZibKLYea2apPR+l2vQdARnPrP9kTqa7NUNfRKl7m9Fb6k9rjimnow==}
+  '@cspell/dict-html@4.0.17':
+    resolution: {integrity: sha512-qY/4BGy9sDQj2CUwIikAYAS81Xx5YmWeM1jKpSM+5GoyLpL1BPRxlDYvCgdfsR2rohUUNPHoQpRDbEYQD6vOQA==}
 
-  '@cspell/dict-java@5.0.12':
-    resolution: {integrity: sha512-qPSNhTcl7LGJ5Qp6VN71H8zqvRQK04S08T67knMq9hTA8U7G1sTKzLmBaDOFhq17vNX/+rT+rbRYp+B5Nwza1A==}
+  '@cspell/dict-java@5.0.13':
+    resolution: {integrity: sha512-yh7HF88Mt2m1YcJMg6FIFnYAI79TBE/8sGQm1zZ412KWnNPLBiAYRNlvWufv4ZRh3cfQFjHtOvC+RNgzYOnhDA==}
 
-  '@cspell/dict-julia@1.1.1':
-    resolution: {integrity: sha512-WylJR9TQ2cgwd5BWEOfdO3zvDB+L7kYFm0I9u0s9jKHWQ6yKmfKeMjU9oXxTBxIufhCXm92SKwwVNAC7gjv+yA==}
+  '@cspell/dict-julia@1.1.2':
+    resolution: {integrity: sha512-JI+cRdLfLr2zAJdaq4czNIV2yIudQKrdNKIW6AmJRzDcb5uYtuaQzWY7QIKrezgWxZnseJDI5fYOkYQfCbMnCA==}
 
-  '@cspell/dict-k8s@1.0.13':
-    resolution: {integrity: sha512-ELGkS13k7K/NEfVimBSrxVTfqXvOF/Kvxj4I62YxRm8bvHbfoXgrGaOx28lPiNRz+dmu+yYtvuXbnURKtYbC6g==}
+  '@cspell/dict-k8s@1.0.14':
+    resolution: {integrity: sha512-aWRGwVaiZ7N5dPPQj8zb3HaPw4pZAQvmet+Ey0bmz+p8q0xxRZ7uYZ+i+3RS+bbg3JK3fP6Ba0KTiRnDmxlcdA==}
 
-  '@cspell/dict-kotlin@1.1.1':
-    resolution: {integrity: sha512-J3NzzfgmxRvEeOe3qUXnSJQCd38i/dpF9/t3quuWh6gXM+krsAXP75dY1CzDmS8mrJAlBdVBeAW5eAZTD8g86Q==}
+  '@cspell/dict-kotlin@1.1.2':
+    resolution: {integrity: sha512-q+EBSiR6QDRKm+s5yzLiTV2Dc94cr/bI4naI1rj+iEeCn4HMc7K0+oDOLSbYGb+xOtzbrADtahL5eLzSRV6V9A==}
 
-  '@cspell/dict-latex@5.1.0':
-    resolution: {integrity: sha512-qxT4guhysyBt0gzoliXYEBYinkAdEtR2M7goRaUH0a7ltCsoqqAeEV8aXYRIdZGcV77gYSobvu3jJL038tlPAw==}
+  '@cspell/dict-latex@5.1.1':
+    resolution: {integrity: sha512-DZ3dz4vKRAp+QnbFHpa2R0gd8B4BKC+VV+xhOoXy5+YKUMCFUujmg7JV2U/255k7ZPrJZKsgMZT2X5gI61YBVg==}
 
-  '@cspell/dict-lorem-ipsum@4.0.5':
-    resolution: {integrity: sha512-9a4TJYRcPWPBKkQAJ/whCu4uCAEgv/O2xAaZEI0n4y1/l18Yyx8pBKoIX5QuVXjjmKEkK7hi5SxyIsH7pFEK9Q==}
+  '@cspell/dict-lorem-ipsum@4.0.6':
+    resolution: {integrity: sha512-lUjEoGP4cZTL/ZYcXV5lbN66d1xOWYaP13OlTHowQZCbGoehIsaKvGvEvXtaMTpvHFHV3dindVscF0NZWNARUg==}
 
-  '@cspell/dict-lua@4.0.8':
-    resolution: {integrity: sha512-N4PkgNDMu9JVsRu7JBS/3E/dvfItRgk9w5ga2dKq+JupP2Y3lojNaAVFhXISh4Y0a6qXDn2clA6nvnavQ/jjLA==}
+  '@cspell/dict-lua@4.0.9':
+    resolution: {integrity: sha512-DfZiK3cApR9hh2agBOfqGXrm7TVtnbCB2NXgSs/K9kLUKNMPFaI7hRYwlk6sD4KTIZcXqtCPpiJgFk6SyLRDEQ==}
 
-  '@cspell/dict-makefile@1.0.5':
-    resolution: {integrity: sha512-4vrVt7bGiK8Rx98tfRbYo42Xo2IstJkAF4tLLDMNQLkQ86msDlYSKG1ZCk8Abg+EdNcFAjNhXIiNO+w4KflGAQ==}
+  '@cspell/dict-makefile@1.0.6':
+    resolution: {integrity: sha512-ckCKxHAPNVRUO93POgtrh4V3g5+AdTVFBy9c9aUKpBFh6GiTtcj9Ppmuphlkry8Tb+OcbqoW+6bsU9E9cqpFpw==}
 
-  '@cspell/dict-markdown@2.0.18':
-    resolution: {integrity: sha512-KLRSwVrwKDz4n7bl2XQjzvaBZbGgx5QKkP5Ok1b24xaO3TpXsLhAbAn1mItvFlI2tF6Rkt83iYjQcYppywuf5Q==}
+  '@cspell/dict-markdown@2.0.21':
+    resolution: {integrity: sha512-D7CrU9EGHH5MKN+iWgYSswZRvT8ARwwG+OuplA4ExJzxPSIH14+o7HsFn+DWWgbGSEtF8wsgDv7MJZZtCtkI6Q==}
     peerDependencies:
-      '@cspell/dict-css': ^4.1.2
-      '@cspell/dict-html': ^4.0.16
-      '@cspell/dict-html-symbol-entities': ^4.0.5
-      '@cspell/dict-typescript': ^3.2.3
+      '@cspell/dict-css': ^4.1.4
+      '@cspell/dict-html': ^4.0.17
+      '@cspell/dict-html-symbol-entities': ^4.0.6
+      '@cspell/dict-typescript': ^3.2.4
 
-  '@cspell/dict-monkeyc@1.1.2':
-    resolution: {integrity: sha512-4VzwdSUVqyUVmAKAzMkVwVa7AkvSi1l1OHdQr58MWq4VR4NQDO8sVQSibd2PMxruXTkxJt9UwVQVHgaaVTiV1Q==}
+  '@cspell/dict-monkeyc@1.1.3':
+    resolution: {integrity: sha512-yHsAEtgJaei+v9Blpu3yIHccM8qcIYh4glNfiX/bEiipOZv02ibstY0qyWg3Yww7J+7EjWbpmmVJNBPsxkSY3A==}
 
-  '@cspell/dict-node@5.0.9':
-    resolution: {integrity: sha512-hO+ga+uYZ/WA4OtiMEyKt5rDUlUyu3nXMf8KVEeqq2msYvAPdldKBGH7lGONg6R/rPhv53Rb+0Y1SLdoK1+7wQ==}
+  '@cspell/dict-node@5.0.10':
+    resolution: {integrity: sha512-8PJqftH3RDgdt5oyBPJehX4GuS+gP/t1Jyul3tIX+Qohdww+e26Q6nr8Pq/FDWUujujh+as2jWe71X6QLDp2cw==}
 
-  '@cspell/dict-npm@5.2.59':
-    resolution: {integrity: sha512-TLh621VXkMAz8Ol24Eo/D+TaPD1R03kQhoAOBhbqaqFDmKRTf0akkSw9Jok07tc1ANUsiIXCdXJoREDwwfbbSQ==}
+  '@cspell/dict-npm@5.2.62':
+    resolution: {integrity: sha512-1G6duP9BrsB9nlIyfLc5ziCa1jf0+Ijzu+pfIyAzxR0ukyDgDkMhKVOpd8C9TVm6HiChokakgVzN7Qd49z0L0A==}
 
-  '@cspell/dict-php@4.1.3':
-    resolution: {integrity: sha512-41oKzl7rLVrrVZA/Gs0ESnP6KliEX7c+IwaaNmOL3PAoHasFDVEmIFeENIzuDdM12UcHT+MlLkAm3Qw/lS/ERA==}
+  '@cspell/dict-php@4.1.4':
+    resolution: {integrity: sha512-Ru4GJ8cGcqK9D1KPm931zrFdaBqIag1liAs0DgR0DlYWW7Ehb4k0In/mPDEsGYHcBodVfxFjs64GCZKJfSjKtg==}
 
-  '@cspell/dict-powershell@5.0.17':
-    resolution: {integrity: sha512-khOoIdBgKRk2scnr7888pf70yJ1Tr3RGdnYcAN0MJ2vtaNRKoOTCFc13gXUkNDHwEyhMI1h9oz3KsT180F2amw==}
+  '@cspell/dict-powershell@5.0.18':
+    resolution: {integrity: sha512-xkJ64M8Z5kK324greHJOMJZE69xn5aGJTR3Z8zITIWY0elmE2spDcLT2qQPWWTIy9TBZoh6q5fvpcWG5dgBpXQ==}
 
-  '@cspell/dict-public-licenses@2.0.17':
-    resolution: {integrity: sha512-Asdumgg3oZ4ki//b2a+beiVIsNZA5thim4t4v3lTDLY/6a8VAPmTjzC3Y2t0x7ywC/bzAhi1KW/fg8JlwHDgig==}
+  '@cspell/dict-public-licenses@2.0.18':
+    resolution: {integrity: sha512-0ifDexoVbhaQ5pwgU1eXvm+m4RO6dLFWumBUHsEp01+45YNiEYEPkDu7XWuzmAApqz5OhWirNbR0qd6N+KOE6Q==}
 
-  '@cspell/dict-python@4.5.4':
-    resolution: {integrity: sha512-OmmvMWHABbftDMgtNMX9Ub4K1/5GpWVVumoJ5hlwZe0HkfUXRT/kV8qxthLdNG9G3Z6rfJ/74Ud2et3GIaqD7A==}
+  '@cspell/dict-python@4.5.5':
+    resolution: {integrity: sha512-khgOJ+5WBT+MQnvvSJBfNKJZM2v95BCuMq99skEc6BwChv81I0kD/sZ5HMM7Mmn1UIEvfyypZb2J6HayOeeN7g==}
 
-  '@cspell/dict-r@2.1.1':
-    resolution: {integrity: sha512-71Ka+yKfG4ZHEMEmDxc6+blFkeTTvgKbKAbwiwQAuKl3zpqs1Y0vUtwW2N4b3LgmSPhV3ODVY0y4m5ofqDuKMw==}
+  '@cspell/dict-r@2.1.2':
+    resolution: {integrity: sha512-uKr4aTHP2XOcXtQ7ineN3Y0zKXoAAhJckjnIkCD1xGVjZNrSphEWhsUen3H+oFuJvYqPHxxu94sDUXfKNX20iQ==}
 
-  '@cspell/dict-ruby@5.1.4':
-    resolution: {integrity: sha512-Slw1dLY/pW5liJ5Fle+MIPphIdleZkIM6STDoXCN7sy298GfbfT34sJTcSZcXzZJVXiCEAvlLp+s1YNr6DuWNg==}
+  '@cspell/dict-ruby@5.1.5':
+    resolution: {integrity: sha512-xsLkJ7JkFM3+YXPWRhsYoPyYpWGzfU4jwzRetzsGhCTQiFGJvvjTHgB1/2rEkgw95eqky/A1K2VYG4HWg1ECaQ==}
 
-  '@cspell/dict-rust@4.1.2':
-    resolution: {integrity: sha512-O1FHrumYcO+HZti3dHfBPUdnDFkI+nbYK3pxYmiM1sr+G0ebOd6qchmswS0Wsc6ZdEVNiPYJY/gZQR6jfW3uOg==}
+  '@cspell/dict-rust@4.1.3':
+    resolution: {integrity: sha512-eb/ZBTHhtj2dwMtA0b0wJ1Jy0stKL3O6TVTZbL26Z0HNiDl2rC6KrJElzVG5wqChJo+7stqxJ2iCjo28QJPs1Q==}
 
-  '@cspell/dict-scala@5.0.11':
-    resolution: {integrity: sha512-+D59847Y61KZ0MBoXJzBMtOXfFhezEb6ShjvJlL7bnryyy6iBwAfozbz7OJAe+KrEpYm+GlVV7Wy4FmJSgxBag==}
+  '@cspell/dict-scala@5.0.12':
+    resolution: {integrity: sha512-z68a157oC6M/1TtQXqyRXliKQ1qOEdeLbtJKX+scCXZj9AXvRcT9ixBmxpGGbwk2+O9vlJy3Hu2gNPx04pWMKQ==}
 
-  '@cspell/dict-shell@1.2.0':
-    resolution: {integrity: sha512-PVctvT22lJ49niMiakO8xieY7ELCAzjSqhejWR7bAMb5AZ9F4WDEs+XdGMnoVHWeXq7K5rcepLPmEJb+37zzIw==}
+  '@cspell/dict-shell@1.2.1':
+    resolution: {integrity: sha512-wRHVfbBpGZl3NqmfZiBeP19Hfz3Decf7QMguBxD53+A6hGKChE0C6IJ/0suS43hCs/qaJ3leVdoxpjqhVxjz7Q==}
 
-  '@cspell/dict-software-terms@5.4.11':
-    resolution: {integrity: sha512-gWQypOjzpMqyhnExsLRjhjaD2xkgUNNacOxdUGM+o/jhHv0NWO3axv+dWZKSQOEfffOHbj+O+wVlLyCxHhu9mQ==}
+  '@cspell/dict-software-terms@5.4.16':
+    resolution: {integrity: sha512-SvD4j6rmSG7NNQB4ZL/sooDmTkLl5+mGGFLPBUuhJ+krI7H+Bj5EqKT00iJCyPptbIcbulvBHuGJZpwnlwhpHg==}
 
-  '@cspell/dict-sql@2.2.1':
-    resolution: {integrity: sha512-qDHF8MpAYCf4pWU8NKbnVGzkoxMNrFqBHyG/dgrlic5EQiKANCLELYtGlX5auIMDLmTf1inA0eNtv74tyRJ/vg==}
+  '@cspell/dict-sql@2.2.2':
+    resolution: {integrity: sha512-ghFRARS4PTVTM/a5cvzAVwBhNo31tii+riBD429MxhhFQMiUUUHXIWefQ9F9JsMxBNYqCZ/2fxPsCXQscFe9ag==}
 
-  '@cspell/dict-svelte@1.0.7':
-    resolution: {integrity: sha512-hGZsGqP0WdzKkdpeVLBivRuSNzOTvN036EBmpOwxH+FTY2DuUH7ecW+cSaMwOgmq5JFSdTcbTNFlNC8HN8lhaQ==}
+  '@cspell/dict-svelte@1.0.8':
+    resolution: {integrity: sha512-EA1K04Wn1TpUIGOtWOx9osEKxAZGM7Nw+gz5tctNFXnCrQ+apXBDNi4s8IWDEKz4WNXr9mKOBfkLtj6jkuwdHA==}
 
-  '@cspell/dict-swift@2.0.6':
-    resolution: {integrity: sha512-PnpNbrIbex2aqU1kMgwEKvCzgbkHtj3dlFLPMqW1vSniop7YxaDTtvTUO4zA++ugYAEL+UK8vYrBwDPTjjvSnA==}
+  '@cspell/dict-swift@2.0.7':
+    resolution: {integrity: sha512-MUuz3z9IaPfx5IzOQAJQ3YwmMtu17knEW6uNXQoOvvUaOS4Qpj541SoWFAhv1+sqZZQEqLxQ/5tHSFs53kHGYA==}
 
-  '@cspell/dict-terraform@1.1.4':
-    resolution: {integrity: sha512-Ere42ilvMFvQA4GlcN0OKlruMPR6EsvaB+iTHzj2xc+NJGRK64V7yApUcWrOrSgTiM/vhWXPIsK3OMfiAiNdmA==}
+  '@cspell/dict-terraform@1.1.5':
+    resolution: {integrity: sha512-oUadKZmV0w9B2cMvww7x1+re+naWSPCLMhH6anD/IQydW6fEHOBJI1ajaONYQ+RJtKSiGxP1oZ01GPfo5hMJMw==}
 
-  '@cspell/dict-typescript@3.2.3':
-    resolution: {integrity: sha512-zXh1wYsNljQZfWWdSPYwQhpwiuW0KPW1dSd8idjMRvSD0aSvWWHoWlrMsmZeRl4qM4QCEAjua8+cjflm41cQBg==}
+  '@cspell/dict-typescript@3.2.4':
+    resolution: {integrity: sha512-UlY+cXwYIeOF0BAloqBefqsg0/m87hg+gJ7w0MFJhAHSSpqqsK3l1RcvqCa651F/9zC4JVipzjcljxGgky8oEQ==}
 
-  '@cspell/dict-vue@3.0.5':
-    resolution: {integrity: sha512-Mqutb8jbM+kIcywuPQCCaK5qQHTdaByoEO2J9LKFy3sqAdiBogNkrplqUK0HyyRFgCfbJUgjz3N85iCMcWH0JA==}
+  '@cspell/dict-vue@3.0.6':
+    resolution: {integrity: sha512-P/7fqxqs0NkCDOS7kFC9QcDZJmmBs39VL1Rrx8lkXGTw4E5KfbczykY9YurmyOQx3bN2CGYI+L75R0dWz38CDg==}
 
-  '@cspell/dict-zig@1.0.0':
-    resolution: {integrity: sha512-XibBIxBlVosU06+M6uHWkFeT0/pW5WajDRYdXG2CgHnq85b0TI/Ks0FuBJykmsgi2CAD3Qtx8UHFEtl/DSFnAQ==}
+  '@cspell/dict-zig@1.0.1':
+    resolution: {integrity: sha512-GYQW5CQzT0lY7eHNRziR1yfThZvPyLJVA+u2OKNo96OWRhqDm2PylnziAoACUN/AYGzUrqdiV/M4Jll9H2/OgA==}
 
   '@cspell/dynamic-import@10.7.0':
     resolution: {integrity: sha512-tRY6GLff3/k0lOCScLnkhzsXuv4FZJLL+8/1See9prblO/+60AAzQEipCceNRqZkopafD7O0up8yYBbDaYtwvQ==}
@@ -892,8 +892,8 @@ packages:
   '@hapi/topo@6.0.2':
     resolution: {integrity: sha512-KR3rD5inZbGMrHmgPxsJ9dbi6zEK+C3ZwUwTa+eMwWLz7oijWUTWD2pMSNNYJAU6Qq+65NkxXjqHr/7LM2Xkqg==}
 
-  '@hono/node-server@2.1.11':
-    resolution: {integrity: sha512-KzKz9vl4vvr1vgLHamj+g5uonbrj5NwAdO3yzOS6cd2HjALVeOgTgeZOyAzNxejbkfOOPIcvuf/Tg8l1pEFLog==}
+  '@hono/node-server@2.1.13':
+    resolution: {integrity: sha512-/GunSCimhJKMmv3jREzs5qk1DlWxjETtyxlqsQBSEsG7LUUeVpD2VEwrDsCqU4jdedRodnhJpOHW/64iugnQiw==}
     engines: {node: '>=20'}
     peerDependencies:
       hono: ^4 || ^5.0.0-0
@@ -1916,146 +1916,146 @@ packages:
       rollup:
         optional: true
 
-  '@rollup/rollup-android-arm-eabi@4.71.0':
-    resolution: {integrity: sha512-/o11tu1olB3S19Qa7gB3lBCxBDgIAftYh1B1xenF0U9yyOKPxnyDhKLnIFFfukovL4v+mgeERFgXngDwfJBrUw==}
+  '@rollup/rollup-android-arm-eabi@5.0.2':
+    resolution: {integrity: sha512-FiC4GJzL2Z1koAyyYVZIWNVqT+rb53Dh4qVJEwPt1lub4ZWqSQ2ZG0E13ut51gjtmYRXcX3l42pPVPI19l0jwg==}
     cpu: [arm]
     os: [android]
 
-  '@rollup/rollup-android-arm64@4.71.0':
-    resolution: {integrity: sha512-z0FBLOpHvKvjGbEBo6L2Z2/muLUxzCdthJe0L8Gzy8U9Fj7Epifal5w7aKkQ4VaWFm1MDWvD+D17vd0kTAMqEQ==}
+  '@rollup/rollup-android-arm64@5.0.2':
+    resolution: {integrity: sha512-fikcyw7RFS6FQmU3ccDgImFpQAo47mhs5See3B3jU/7q95XoykZKHF1cZpp/aR/uK6qAU4Br/xNNYy8q2Cunrg==}
     cpu: [arm64]
     os: [android]
 
-  '@rollup/rollup-android-x64@4.71.0':
-    resolution: {integrity: sha512-O6CMrN6SWCC1SgdfEMaBWLH/7o0B9Q9qfkqULvm9eiRFJcV8mv0+MXh6o6yWAKFxHXOtwTc7X9yn3m/Z/7PmCA==}
+  '@rollup/rollup-android-x64@5.0.2':
+    resolution: {integrity: sha512-uU6HKYOrOOP7Zx94SFSLGZyhPMpb9S6LQ/tqPqB/7UTOMToguo9niW6cgbKYr1eopz+eFQZPq5eAPrmqpsVtNA==}
     cpu: [x64]
     os: [android]
 
-  '@rollup/rollup-darwin-arm64@4.71.0':
-    resolution: {integrity: sha512-t9FgScqkvztmhSR/Xh7VJt7NNBYNUa/WsrTbUtleUtic+3HDDE3Wphhb3ITEDjZoCMdPS9WW79HZlyyeGmSUsQ==}
+  '@rollup/rollup-darwin-arm64@5.0.2':
+    resolution: {integrity: sha512-gtGnbx+VSPViZNtwbgq7fbhucuu7xXiZvYzc7vhfG+Djn0JXCcWta1vsEARpHycQYgyk7PsuaVsp4VJbsRi1Qw==}
     cpu: [arm64]
     os: [darwin]
 
-  '@rollup/rollup-darwin-x64@4.71.0':
-    resolution: {integrity: sha512-ZbgLtkqI953xkDoIUxsPCADcI6DU7uC/zULd6YW2zokpv1TN63wYOxfDu8ewSGhi5P25GzbnVHEES/YK04nQ9Q==}
+  '@rollup/rollup-darwin-x64@5.0.2':
+    resolution: {integrity: sha512-vFZMgN3+OJt5QfhNWLMQdCk3zNd2qlQ/oAq/IdTT4Zbdh4nBUos2UZxPyzlSthchulMUD64wua2dMNARJQNgZg==}
     cpu: [x64]
     os: [darwin]
 
-  '@rollup/rollup-freebsd-arm64@4.71.0':
-    resolution: {integrity: sha512-gEaei1SIGmurUoKhS7jSdWVJ5WW2nIVrxT7M1B/2ud7+bDvhdFIV6KyTlGDHfOlFjiD/KzcGkR1fD9EdM6XcLQ==}
+  '@rollup/rollup-freebsd-arm64@5.0.2':
+    resolution: {integrity: sha512-kvQvgGpZ/OWrJdWdFi17OhqZ5Du/iD08m/fREVbVQKAHOvSMd+YBZYKmpycOgRAQO4L7hAxfy/j3jkYs655pww==}
     cpu: [arm64]
     os: [freebsd]
 
-  '@rollup/rollup-freebsd-x64@4.71.0':
-    resolution: {integrity: sha512-fcciCrMyU3jAJTe5Pl57LP9F42d/e9CKVwgTa9GSJetGtC90q9g9rxYH32Mz72kQh40WgnuuQW+uqCOxERPJ6Q==}
+  '@rollup/rollup-freebsd-x64@5.0.2':
+    resolution: {integrity: sha512-FXQAynLuFToRDrxSbZbGFOR4n+bKSVaGEZ6vTwW01JzfjoxucECODtyGihraSvLXM0JA+Fkd+TTaLbgi1FifnA==}
     cpu: [x64]
     os: [freebsd]
 
-  '@rollup/rollup-linux-arm-gnueabihf@4.71.0':
-    resolution: {integrity: sha512-lxaWiLKXNj/p8VGJ9eCG4LIpJ173q/VwFeRSCs5PzdoXhvmZnwChsNW42Kg+iRQBhlM1+IpnHU/X+w5i6mnsfQ==}
+  '@rollup/rollup-linux-arm-gnueabihf@5.0.2':
+    resolution: {integrity: sha512-SEG5gDdWBqRnToDdQH3kmyOdcan+ktqf07SLbx9tNp+TadEQ4qVLulm2KQAvwsfK495rWh+XrZsdRAP0tCBYgQ==}
     cpu: [arm]
     os: [linux]
     libc: [glibc]
 
-  '@rollup/rollup-linux-arm-musleabihf@4.71.0':
-    resolution: {integrity: sha512-8V3OzQ3kacAp7XF2bXx+y2x+iOtLsHFWBsnVtrZSs7V90j7cZIzuc/ylkqog0QD4OOAWwHbUpwKjYx4SGlYflw==}
+  '@rollup/rollup-linux-arm-musleabihf@5.0.2':
+    resolution: {integrity: sha512-ouRB2gleSyyQnViDmtLyVRtzODQtWvbM+rcCNtFCYFBNpV/z19iMtBxw1lyiq4LT3X2Oyko4FFnVLG2mqp/Tfg==}
     cpu: [arm]
     os: [linux]
     libc: [musl]
 
-  '@rollup/rollup-linux-arm64-gnu@4.71.0':
-    resolution: {integrity: sha512-VnrO2laSx0pT2nuE9dJgjF5e5cKIIIDC3dcCyLJaxI066On99l3YxW40qY7t7w/QgHRKjdCNMig6010TKSMP0A==}
+  '@rollup/rollup-linux-arm64-gnu@5.0.2':
+    resolution: {integrity: sha512-CWDCHNgvbih9wo6al02mVtUpziuGqlyZ8RTIF4dAp0UTHub4xStkVd9pTudNXZQHvedLSuQg39oZtLefXAMWkw==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@rollup/rollup-linux-arm64-musl@4.71.0':
-    resolution: {integrity: sha512-hku/BFEPlW/hjUA3jtmamDiwOU6eBtHnSMFyv8cNIod/bdB57wNa9Eth9peAVwGoSpcHttGudC41usEhDw8HPA==}
+  '@rollup/rollup-linux-arm64-musl@5.0.2':
+    resolution: {integrity: sha512-nUzqUM1TRt7R0bKj4Eun7rI/2YJyy2K/DBbSMUZfLml5vbV0a5Yei91R5l9tshOKNiEOqJjkjNbI+XIOM8bVPw==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@rollup/rollup-linux-loong64-gnu@4.71.0':
-    resolution: {integrity: sha512-377T6bl43FmAd8hO6p5Ed/0HcMcBR6AKA13zV/r3cq/Kt16m4gYCpKXlv8NeoE6X0XjAObO846IjEUENMbNKuA==}
+  '@rollup/rollup-linux-loong64-gnu@5.0.2':
+    resolution: {integrity: sha512-eAxiXDBYoiXJJn8YhjLwAMWRIGPF6h1/Jm6v90d6rvUpSAx2RbCbGDuIf16kcs9uf2BFVjLjXoanyB4nJ67dgw==}
     cpu: [loong64]
     os: [linux]
     libc: [glibc]
 
-  '@rollup/rollup-linux-loong64-musl@4.71.0':
-    resolution: {integrity: sha512-FD/TT6OJyZ+cl/sZjCi5s0tF7dlyfWc/Swl19L1zB6e8DL2d9CzOXrl4IcFB2uaobzRQNZVbGD5nwGig9fu/UA==}
+  '@rollup/rollup-linux-loong64-musl@5.0.2':
+    resolution: {integrity: sha512-rGxHQ9ypzSFzwFTmbCZRrNWbaTOJdnCAbrj+PMYDw6NLpAFjViZpcriRdaeB+a0RaUpDdpNkm5oAwf9QXYIUug==}
     cpu: [loong64]
     os: [linux]
     libc: [musl]
 
-  '@rollup/rollup-linux-ppc64-gnu@4.71.0':
-    resolution: {integrity: sha512-mg0x9GiB9SohpRf58zBIFD6aSUiIn7XINKOQ5Odb2wgDUPy0Fgn77f8IXn0oJuqQ7u2adr2pgWKUqKA/2rvWWA==}
+  '@rollup/rollup-linux-ppc64-gnu@5.0.2':
+    resolution: {integrity: sha512-sqKrmbHy+ZKLrqT9tjBss88mQzACszXAcHS07bTKfY6Bd6E9aXHNfgIoS5ytypjkOnPDkRxEPksPX5GT7Oj/kA==}
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
 
-  '@rollup/rollup-linux-ppc64-musl@4.71.0':
-    resolution: {integrity: sha512-SreaZc/GiQCuEeOBY8bS8JYa/v0FRinuapFcI/7fochQecL/zF1Obw3JJerlDHSDSUA0xodbNi5oUC167ncxZw==}
+  '@rollup/rollup-linux-ppc64-musl@5.0.2':
+    resolution: {integrity: sha512-mBINChKoo2vOBDbBbbRL/LDvvQWpvBSLthsw3+kVutlo962ROXheunTXMq0ucwG0/ckR6qWVtkpj7qnQLXVNNw==}
     cpu: [ppc64]
     os: [linux]
     libc: [musl]
 
-  '@rollup/rollup-linux-riscv64-gnu@4.71.0':
-    resolution: {integrity: sha512-/VBptN6fq3JhHZN8kN2AQkGQqBxlpSYPPAqcifhfJwhaukUm/r3ZfJmXuj1SORjB/URX0j8LROlsFtVjZcXFzA==}
+  '@rollup/rollup-linux-riscv64-gnu@5.0.2':
+    resolution: {integrity: sha512-FO87zQq8v80llJsSPb743YSYrjM53qHtbQQCBKuHvQ33kZ/PdZQp4ZqBRZeX1nTozlFLbP6Nzh2CIEsISAKE1Q==}
     cpu: [riscv64]
     os: [linux]
     libc: [glibc]
 
-  '@rollup/rollup-linux-riscv64-musl@4.71.0':
-    resolution: {integrity: sha512-f3vBodq7dSFApS00e26SXFaUnguT0VY10A1Fj70kUddXCH68TdQJ0xQVu15qkxt5/9aI/jNiNHBwW/lWlfCvuA==}
+  '@rollup/rollup-linux-riscv64-musl@5.0.2':
+    resolution: {integrity: sha512-+5ZRJzmRpLbsC6XL7j1t1aiYJAXgyvyUeGgKuO7ZqaDGPnZunXX48vgeIViO0IKm+Vi02iqUc/Lj+QHjo/EWYw==}
     cpu: [riscv64]
     os: [linux]
     libc: [musl]
 
-  '@rollup/rollup-linux-s390x-gnu@4.71.0':
-    resolution: {integrity: sha512-P2bfkI3XYtKgy6eGuOYO752lCQegf4Q7XB4aQ9xeanm2loq/zkqX4mv9DBRSWxsTN9+AaNZMh5f86ST8uiWysA==}
+  '@rollup/rollup-linux-s390x-gnu@5.0.2':
+    resolution: {integrity: sha512-QM4ots1vddPoSCQjYB+QhA1quvi6R7Op30UJ6vIpPV5OPUOd4Eh8gopbfS8qGcJZ80RaRjncHs5Ys3YWDFlz/g==}
     cpu: [s390x]
     os: [linux]
     libc: [glibc]
 
-  '@rollup/rollup-linux-x64-gnu@4.71.0':
-    resolution: {integrity: sha512-Y3yEqIAo53y1Qgg/r94kBSVxIfbBwS/sGbnJ+sOS0yk75td9nLxASu0b78zUnhCrB3QlnjWOci+DqtMj/MbGYQ==}
+  '@rollup/rollup-linux-x64-gnu@5.0.2':
+    resolution: {integrity: sha512-IixmpiqkVrcnRmykMak3NJOCqSxgoQCNJVeXHIQAy5D35wQgWT8k6lManY2KMbb50wDg3AddUdV2ZVLXSdVE+w==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@rollup/rollup-linux-x64-musl@4.71.0':
-    resolution: {integrity: sha512-nTkdV047MBqdEBdAVo/ettrNvhNMNf9IZnYOtuVTENKkgCwmLlWa9ZK4uo3gO90ge0IEksqUQ4JduL/QngV49Q==}
+  '@rollup/rollup-linux-x64-musl@5.0.2':
+    resolution: {integrity: sha512-upukUVYUL4fd+A7gb+2oKkvXNu+fE9NmRPHefMIqi4jKQHgPamA6orgyv8aTn6vvoPqFJxkjlh3GhHxG3GVsQg==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@rollup/rollup-openbsd-x64@4.71.0':
-    resolution: {integrity: sha512-hslmeUczSzN+3C6yVb9rq963aKcfx2sVF6x1bkBl9nsNye8sNJ8gcC5jGq/L7YwSS7YODx6V7qNEyH87/5hO0Q==}
+  '@rollup/rollup-openbsd-x64@5.0.2':
+    resolution: {integrity: sha512-Sr+7UzZkuO4k1UVnSFzPBGH6M5fdJHz4eJYvm/ri9ICltswwK/KCV5e0AeMQ8IR836A878uYztKMa/lwvLWgmA==}
     cpu: [x64]
     os: [openbsd]
 
-  '@rollup/rollup-openharmony-arm64@4.71.0':
-    resolution: {integrity: sha512-jfIX1Ihs0Q/uWdjYMQ7G4aDs2cSOZOBrIxmBBJaD9deOjYEooh8+hu+lvQcKaO161J1N9666xHldhvx0gaVkXQ==}
+  '@rollup/rollup-openharmony-arm64@5.0.2':
+    resolution: {integrity: sha512-fTL7KzsdiJ5kihpHMCd2snpwAXR/OiBhBzk8vNfZnAaabFsjv2vEe7Wn2xrv8mPt7BxP7REhr68AeUv+NjvujA==}
     cpu: [arm64]
     os: [openharmony]
 
-  '@rollup/rollup-win32-arm64-msvc@4.71.0':
-    resolution: {integrity: sha512-zbiqbsQeyx2/rQyAlDuUHhufgsKLqpVm5BX3TbeJtpJ2VXTh43QknPlkuS0Id4zg11CeIar5zKmdAoOlSxVRHA==}
+  '@rollup/rollup-win32-arm64-msvc@5.0.2':
+    resolution: {integrity: sha512-f90fI7laZPpshuFdRJo6vFWTIfQ8Uy05s2Bne+YESiUaliC5sIblGxcljJo1lMQwdtSeGPYF5g2kzKVqZrqABw==}
     cpu: [arm64]
     os: [win32]
 
-  '@rollup/rollup-win32-ia32-msvc@4.71.0':
-    resolution: {integrity: sha512-knjqNuUZOJ/RjX4raUTAOr2Df04a+uxYpHLu4npqR/C1MDN4/04Wwj9OXwKFkR3nmseSmUMXzgDr+KQe34szig==}
+  '@rollup/rollup-win32-ia32-msvc@5.0.2':
+    resolution: {integrity: sha512-+UCybO9pj4+DCcffRyOXKLYQJRyFoBZTAhXPQ3gB3fBKW1t8bTM6h3EyhJPjlvDeW8N473YUI0iGXoBelDl5ng==}
     cpu: [ia32]
     os: [win32]
 
-  '@rollup/rollup-win32-x64-gnu@4.71.0':
-    resolution: {integrity: sha512-cY7TocVG/oV/IyYk2uq/UPbnpXgxDH5D8PaEI5K2IMi1JBoh6di+MrC1jofh8ysUKU/1cAWXbpeSaUq4z/AGyQ==}
+  '@rollup/rollup-win32-x64-gnu@5.0.2':
+    resolution: {integrity: sha512-OleKH2vNmPtozxFtQGPepom9pEnp9pkbEbjI0q3PIhXHiOBYiU+EBBAJfacJLIXo/Y4BOU3X7rVTCPTqgr1IOQ==}
     cpu: [x64]
     os: [win32]
 
-  '@rollup/rollup-win32-x64-msvc@4.71.0':
-    resolution: {integrity: sha512-iJMO9SnbBXsasVVjZtHBAF6w+zEVKgJCUXqygaJrhrxzCDhQ1fqFXfhMFxOF9lep3x/OOWYFqZ2GcmsM920pUQ==}
+  '@rollup/rollup-win32-x64-msvc@5.0.2':
+    resolution: {integrity: sha512-ys50K4VyCAgsl7wfAJY7Br/LDuo12KNZUsXcoIBISdeRBaiOddBKukW3EP26t2gB5Dws0NtBBvXTlvESY7nstw==}
     cpu: [x64]
     os: [win32]
 
@@ -2126,8 +2126,8 @@ packages:
     resolution: {integrity: sha512-DRQrjyLKaRLXMYo7SNUznyGabtOLJ0b9yfBKNVMu6PsUHJifGPabXuNXmRPZ6qvyhHUSKLQgeLaX8L3Og6uFUg==}
     hasBin: true
 
-  '@streetsidesoftware/auto-resolve-map@1.0.1':
-    resolution: {integrity: sha512-4MYCw4F+xdLJgBaPYQ8fxbCqwZpjUBPVJbXvLw9b9HNkcuTV3JmoajsYibKgvP92RKqjXUtqwF5tIfK9oRMuEg==}
+  '@streetsidesoftware/auto-resolve-map@1.0.2':
+    resolution: {integrity: sha512-393qEhaCDxe966AkPjSZlvucTIpPH9VecLrZ0ACSW0KdSAAZqmF0ECnUU/em1JBz0/F7oWmc6WtUwz+UH8tEGQ==}
     engines: {node: '>=22.18.0'}
 
   '@streetsidesoftware/unindent@1.0.1':
@@ -2189,24 +2189,24 @@ packages:
   '@types/yargs@17.0.35':
     resolution: {integrity: sha512-qUHkeCyQFxMXg79wQfTtfndEC+N9ZZg76HJftDJp+qH2tV7Gj4OJi7l+PiWwJ+pWtW8GwSmqsDj/oymhrTWXjg==}
 
-  '@vercel/backends@35.0.0':
-    resolution: {integrity: sha512-FTgUL8avErYytY8t7Ozu+qOSy3dVBh2MXK650oJuv58uy5G/NIjc+qLUPuVXxeSmXJRwibJeYGGsEXnBaEw1Jg==}
+  '@vercel/backends@36.0.2':
+    resolution: {integrity: sha512-gDtTeS4QrxyRz+IF9C1TaqnYFyBg0ya9uLUc0HxAQdauP1O+fX9AJR7rejp06RJQ8lCupVMzvbp9qnBaF0+33g==}
     peerDependencies:
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
 
   '@vercel/blob@2.9.0':
     resolution: {integrity: sha512-o+1CMRlT8/RvGo1aGkFv40F7v3MLdSOaVaIccepBXWrXgonKId3hHKSKGQ+iBDPoSe03crmHfhpHtTs0CCXiig==}
     engines: {node: '>=20.0.0'}
 
-  '@vercel/build-utils@15.13.0':
-    resolution: {integrity: sha512-CHlE7gvnLPy6Y9aIthVWKJ8qANFkSjuDLwGNCCChtyBul1mLCw0hGndueb7h9/oBBzDByXeo7//qUTMn8oD8EA==}
+  '@vercel/build-utils@15.14.2':
+    resolution: {integrity: sha512-m9NWD/tackVPoNqO2RHZ2Vvd+IMsIoEYiL/Ox0jyTT3eHP5yVlGa8t0N8z+2zebjNgOVt5p+4u8ejog7916CeQ==}
 
-  '@vercel/cervel@0.1.106':
-    resolution: {integrity: sha512-brlc0k7ed9ncCaQ73asTOHTBFOkaHCrvq3tmjS7SRzjRkZ+XGWLSHF2YWlWaAwWadw5J//NK0F2c+4dlPKjt0A==}
+  '@vercel/cervel@0.1.109':
+    resolution: {integrity: sha512-gNOw6+WF2t6bnT/x7mL37u9Y6Kmprr0XhuJBxEx9tdfkAxC4oyWQNQihiD8RLGsxpFCSxb1NT/ky9TET4LH+5Q==}
     hasBin: true
 
-  '@vercel/cli-auth@0.4.5':
-    resolution: {integrity: sha512-hIm/NkOvr5NvbDrkGs63kH+F4ppBZ6IVQSxckF+jk7g79F9ZxB7JpG5mT/YOEXweGB4G4htXvqXw8Q5uAroyBA==}
+  '@vercel/cli-auth@0.4.7':
+    resolution: {integrity: sha512-UBFpgUaNr9KLgkprJC2q8D83wqC4h4HTHhgo+q6SsulxW6T1O2fjBHnEe65KMwYwXG5f+Ob2GoUpAUsBn18+Yw==}
     peerDependencies:
       koffi: 3.3.3
     peerDependenciesMeta:
@@ -2216,99 +2216,99 @@ packages:
   '@vercel/cli-config@0.3.1':
     resolution: {integrity: sha512-sISbygqlFXYb8qfPu/+2Cf/A8IjrlAuZePdag3EDQr2PRA455s7UZtl9Ro674CWsB/saBRmz3jEkw0YsQs8OoQ==}
 
-  '@vercel/cli-config@0.5.1':
-    resolution: {integrity: sha512-vysmbQNNeR01xcp9DMZlKJusTHAQ7H6nwTKgOgIy5u6Q8gmjkRa/cW16wYOCABnMCqtgv1p8no9bDFUphsr6hA==}
+  '@vercel/cli-config@0.6.1':
+    resolution: {integrity: sha512-2hW9CjHi0Ry+94F6BKIqVJg3s5X9Pe80AOHns3lNHaM3R/GLh5xVsOi0sY2uo97Vd6F50OmKaYKYt12BdMF5Ww==}
 
   '@vercel/cli-exec@1.0.1':
     resolution: {integrity: sha512-g9XerViJ/paZujufXYcu5XYI2vU2rtB4sgdpjUHde5RnOkdmpu0ngH46LCFGHoPXO/C+qDPSczIHIRN+8Q2YKQ==}
     engines: {node: '>= 18'}
 
-  '@vercel/cli-support@69.1.0':
-    resolution: {integrity: sha512-PBKkEBjPsoto1Qrh2buFsEQDj5SlPLyxW3wh9wIKr5qtvz3nvzkew1PbQdmwq3GC6j8uRfQS3cqaQLjomAewLg==}
+  '@vercel/cli-support@69.4.0':
+    resolution: {integrity: sha512-Q+7YCJZJXzD7hgMA0krFbNUlgmnpTh/Ft6rN6etg7RKPMe1JVTbrIPRBkDwZFAZtX1nMZlTgAgfhneqRnvOcMw==}
     engines: {node: '>= 22'}
     os: [aix, android, cloudabi, cygwin, freebsd, haiku, ios, netbsd, openbsd, openharmony, os390, os400, sunos]
 
-  '@vercel/container@35.0.0':
-    resolution: {integrity: sha512-424l8jBkm4Ea2JT5bKCUbthcT+rFBFsn4jWj5GN4j5WE0rwZsOxytx1C8XjWTNQ/Z9jIsLYpv+zszJa/fJt+BQ==}
+  '@vercel/container@36.0.2':
+    resolution: {integrity: sha512-VMvcEqAPGQvzDigpQxOsJX/NahTNmuHKXnTZswl3I7+/JCwH3WSEsdCMnEaYr4zr8NF2+pBhHX5RD/vJ40aY9A==}
     peerDependencies:
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
 
   '@vercel/detect-agent@2.0.0':
     resolution: {integrity: sha512-ekW8fOwyeW9YUiShp8Cb7puriW36zqphNjSLaKgX1+tEG0zRHXu1qXDoyXZxiO4eoQuGtUFMXjANSxT7ZJAh/w==}
     engines: {node: '>= 22'}
 
-  '@vercel/elysia@35.0.0':
-    resolution: {integrity: sha512-cn0kdaOj0YaxYRnje7eey63TlbpBLTRMgVLf38qPthVRM67E6DA3ugA25xB2nSDHFqdlO7YRWx0cJ517U5Y7/A==}
+  '@vercel/elysia@36.0.2':
+    resolution: {integrity: sha512-IdxDsR5tsQbIutSWFHCeyO4xP46FTkE9pNe1golftpF9MWFhN6T+FIWpn4RQUjdUKG/r3bzFm/zv4W3vOJzKNQ==}
     peerDependencies:
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
 
-  '@vercel/error-utils@2.2.2':
-    resolution: {integrity: sha512-/9u0e2pRp3KlBb3xOH6Al/UsK8EazxmsDYgrba7Byx3hJXLirJuF4MQBlFHc+NLBXgD/aun4OeS+9D5gyd9nqQ==}
+  '@vercel/error-utils@2.2.4':
+    resolution: {integrity: sha512-UN4avgQ7tvcfB5vW5yobbxwFxQbazZ6jZkmqJUk2lse4jjIuYxeTwsBPQdOZOWay8NZgfx/vbCUZ7xJ7yQi0DQ==}
 
-  '@vercel/express@35.0.0':
-    resolution: {integrity: sha512-inDzoTCTQrGPIYDAQ8F82BzWx5GakvV62EavRoS3XL4bZELnXfaOUe90ElioTqsw6iLhtg/7IoPf7CAiCN1wRg==}
+  '@vercel/express@36.0.2':
+    resolution: {integrity: sha512-Ttj7FOccCBWopjWHhq4omTzDUnx82cPxg3iHYfqYcEZAoO0VDVXpUYcdp2dGdYKfS+7MBLc4DG52RYc66loH2w==}
     peerDependencies:
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
 
-  '@vercel/fastify@35.0.0':
-    resolution: {integrity: sha512-/u315vKe/JZzp09IZghvyNNLX+X+UuD3WawfuJTnVQl4CZ7AfhJ9BIvCPuqzBX095crBnCwCvakCTnydmahRcA==}
+  '@vercel/fastify@36.0.2':
+    resolution: {integrity: sha512-q24n1uUjgPuiQGaaFtyHE/CkYTQreo5ocO6+b1Ijhq3Wx32CowN04Gik8+Nbo/Na35fFlDmVZJ1BIPaQXZtnNw==}
     peerDependencies:
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
 
   '@vercel/fun@1.3.6':
     resolution: {integrity: sha512-c05ioJxn3ShXAPoQAX7UbLVaKw7HSMDfJt2yljfCsDqGHN+Iw6mK4AMor4vcA+zsGFPngmJO0kVWP4zF2Q9rTQ==}
     engines: {node: '>= 20'}
 
-  '@vercel/gatsby-plugin-vercel-analytics@1.0.12':
-    resolution: {integrity: sha512-Ejlhwxr7EBYJxtwYnlh6Vm6A2dPsUSPxMdYrfv0koZkgAzVwo7cG4aDQiy7iASMaGzwuI/PAnwlY2sJBF5b4OA==}
+  '@vercel/gatsby-plugin-vercel-analytics@1.0.14':
+    resolution: {integrity: sha512-zRS/yd9eFv9zrO47gebdgBd+xB0nISuy+VtlL588owfDUn2SghaWIzWNFyVShHYtFhWvYCRpv93h7rCB5wyDvA==}
 
-  '@vercel/gatsby-plugin-vercel-builder@2.2.98':
-    resolution: {integrity: sha512-/iZOkgtK0ifizW+m2pq4/Xr1MbZsjs04DuzddljKWp07PxrJRvwTMScoJ2UaXh8CRJwmh86m215Fual4YjgnPg==}
+  '@vercel/gatsby-plugin-vercel-builder@2.2.101':
+    resolution: {integrity: sha512-u8i4TxfDdSsAD8OcZLZEwBQcOY+ltpPVG5Bk/JCeNYhXQBVQYd1QDrqVdGNDlq+YUsfQfJrgTifkoCnyyeAmFA==}
 
-  '@vercel/go@38.0.0':
-    resolution: {integrity: sha512-MGNY7nlAGXQD8xaNGoDcYHqChvaunwUrY666ra+xE6ekP2lzcIozxsBq+FRmJRIfmfAfKAPFsDmJNjZl+wtNiw==}
+  '@vercel/go@39.0.2':
+    resolution: {integrity: sha512-yyhQ4rQWW4eYfFwbuAUWYf6UqNUPLQpWho6WuIikE0Id6DluU9S0Vcg4NCMI/2gW81iXNSCvuRlfSF5Kz9zBJw==}
     peerDependencies:
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
 
-  '@vercel/h3@35.0.0':
-    resolution: {integrity: sha512-nTIFQyGWtodwhzM49v0W8Wg35EInoRUtOq/oMa/0bFLe6xaPWWyeq6y6hVawEWNlCymgbe/TYH8MjwMMQuYb4g==}
+  '@vercel/h3@36.0.2':
+    resolution: {integrity: sha512-Ptfz2XANkgJjNMNresFg2apSXHC/WVi6S7j1vWdUXQBtEllmPK2KXqQn0I3aFY/8Fqqb0hFWPM3J2Rsi8bPdLw==}
     peerDependencies:
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
 
-  '@vercel/hono@35.0.0':
-    resolution: {integrity: sha512-Px0nZ3zpuktEG+ROdze5YZTQVtF2TfZskPb8cYe5KhsP5Uu2tJdXg57y0C+5MG6vpwox476dsqLCT5SDaX2TLw==}
+  '@vercel/hono@36.0.2':
+    resolution: {integrity: sha512-5LTjfLaYAES9Sj3YaReM+3iMYoqbkXj7F8vjZcyf/gfQDgqZP782M2tZ/U/LC9uBrzOZPH9oMIjAwwtjUxCMTw==}
     peerDependencies:
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
 
-  '@vercel/hydrogen@36.0.0':
-    resolution: {integrity: sha512-8dgdvTSzVooiEd5xmFCxID9WS68WKg4Xyeja7WCkjUMTUKY7SdwSowOeAevLWDFJMxbjIy2EXTidsWI3llVYuw==}
+  '@vercel/hydrogen@37.0.2':
+    resolution: {integrity: sha512-LVI54KgTnHDEHTmHISVCsqBjXvhbDuBgf8QmfnjHQOYfzaDybPNvuVlhIG3YQCajgSI9yaOWYnxRp/nmh/e82w==}
     peerDependencies:
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
 
-  '@vercel/koa@35.0.0':
-    resolution: {integrity: sha512-rV1KMbIuJbsktt10Eu6aby3j/6UiANHwnCJOVm9V+Z9t10SaqlyZBlGyrFTumzsHwyOIEVGB+WkWzYBz3GRuRQ==}
+  '@vercel/koa@36.0.2':
+    resolution: {integrity: sha512-xnKRhubw9Br+GX7WtZSMGRBHFItHEnZOELGvnpSfxx4k4p6XjPSVWbzt2jbP0YEZXBIycWSXaPsSOr1XUZG+Pg==}
     peerDependencies:
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
 
-  '@vercel/nestjs@35.0.0':
-    resolution: {integrity: sha512-XaabwMpo5KPobKlmJyWqDZQWCLjvcxQm/yulYyOG1G9GgV7viLJEoBt8QxP0Eqmf8BLdyZZHXicbiLuTkzO7ZQ==}
+  '@vercel/nestjs@36.0.2':
+    resolution: {integrity: sha512-TY6GgfZs4q5e+N0jd+YbV0RotByqoyyc2I42c6CEDuuIKjl55LSzToh9uhUwAHJxctTc0CVnl1T0kmziqW5rdw==}
     peerDependencies:
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
 
-  '@vercel/next@39.0.0':
-    resolution: {integrity: sha512-/DuSX2tm3GKgPvXr5rjOa1cNJYJ3Eeuyj3QgPbKIlh0DecIN9MR95BL07zUt3CY6qxHZaVic5wqeZYLt6C/q9g==}
+  '@vercel/next@40.0.2':
+    resolution: {integrity: sha512-hb94NRcRga30B3BeI1FcEHJf8jCTXPdu95+jf//SWkLFbzsYfddWjWnOg2snGvyF/TfIQ7QNeWAROzTT9sgDnQ==}
     peerDependencies:
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
 
   '@vercel/nft@1.11.2':
     resolution: {integrity: sha512-joJ/I0qH6GN+aB+GH1Eq5ID2BEbp0PbBNjXmOz1EpaE3uYN7PwQ2Gou6hfw5zwRTYj6EcHzLlk78gkJY15lp2w==}
     engines: {node: '>=20'}
     hasBin: true
 
-  '@vercel/node@40.0.0':
-    resolution: {integrity: sha512-nXgvrm9tY6dhfTILLFhrHgBHnTyacFXm7JI/ysFe6mowkzdhRkXrlRfIuQdi0esGYcFdmrbXfMUXgGL46cM70Q==}
+  '@vercel/node@41.0.2':
+    resolution: {integrity: sha512-O6yIZXzBX+orAg/yLDvR2zSd+hgDGyZKPSKdcSPjcx1eIHebYBefeuJ6/Jk//CWh4Dgt7HZbwO4sS3XtI483mg==}
     peerDependencies:
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
 
   '@vercel/oidc@3.8.10':
     resolution: {integrity: sha512-sPw1kIfQEA6/2dB+zlAJHnhhNBRJ8t/t4HfFvKO+g0EPBA7NbCKyGovuhgAV6Mnl865ka7HqCEguIy596czdAw==}
@@ -2317,83 +2317,83 @@ packages:
   '@vercel/prepare-flags-definitions@0.8.0':
     resolution: {integrity: sha512-ew2vg7zdeVTi7P2uK4iBmPzOH/SA35PFjagpLMmQxRbxinZ3Uza1R3mVl8I7XJ5koeeVZIa9JN3Y9TCXYU1Muw==}
 
-  '@vercel/python-analysis@0.16.1':
-    resolution: {integrity: sha512-zlUrEjKiGJ5Uzz4KuHG5gZck0rt8iTXDcStMgiReWzaBqmq54IjpUe2E8uJzTZTqmaVBGFeRKl3tRH3M7KySAw==}
+  '@vercel/python-analysis@0.16.3':
+    resolution: {integrity: sha512-3TSpOse48BVeRpeHRmmodtnO6c9Z0VfaCJfM1HRXxp4Lz6Dbva2JmJEkbaiLU1B/zUzkOy/7yTVV9GsQSvwkrA==}
 
-  '@vercel/python@41.0.0':
-    resolution: {integrity: sha512-y7CqrP75Arh3VDwfj1cl+40tnP4M31qcaEobccYkIf1JRpY3ut5aoI72p1/Bd8hNcVi/50mFNaMP27pyK3omGA==}
+  '@vercel/python@42.0.2':
+    resolution: {integrity: sha512-yFh7CDDyUkZlkCc+1r3UyrSJVII8t8izNwCYD6hPNTlXMoCOJiRrewheQdSoAnzOJ2u1l75xMuEjRZFAvAiC2g==}
     peerDependencies:
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
 
-  '@vercel/redwood@37.0.0':
-    resolution: {integrity: sha512-7doQGWHmZGGg2tgZ+/fawVM5Ir1b6raW1bp5x3fYPYYozrV9PWGSc/LaRfrzoVB+kYjXUV8nnN31pQ/tXPs70g==}
+  '@vercel/redwood@38.0.2':
+    resolution: {integrity: sha512-OEhkg4Q7VYpLRbMPu1yTWKPwYSghu5kOiAf84g/Hfuw9M600vl+WmzSjQ1a2cU4ZPR8If2pPhc0tlgHrsB2Owg==}
     peerDependencies:
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
 
-  '@vercel/remix-builder@40.0.0':
-    resolution: {integrity: sha512-t013hajKL6EM40BLTaCQz3DAt/aaN2hebI5Dwenu8/aQX4bV6joWIMOak5tqEd2g9fCGSNhOOTgL9lYnG+fCPQ==}
+  '@vercel/remix-builder@41.0.2':
+    resolution: {integrity: sha512-kIwEIlbPt0KWoE183SJAmHxC02oWFjXyBc6nYfPYsxJFlT43EIMaZAi1lkRvW9TYqPPMKcUBr+VXED5emrMNoA==}
     peerDependencies:
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
 
-  '@vercel/ruby@37.0.0':
-    resolution: {integrity: sha512-zl/PBR0xf7zzw0z2Nk5NEzplyUYDjmHLZKdCwPPcJIP7ev9TWZhazmvU4wV/qmZZSSw1md0AgMc5jLz2NPKHEg==}
+  '@vercel/ruby@38.0.2':
+    resolution: {integrity: sha512-nXxuG2pzM+fR1TpyEuTZihPjqL8s61AuzIvuPGk6t8XUTx+TCFWEy5VuHqjvj/wVLYXTy9MNsSFaQKWRf6IdxA==}
     peerDependencies:
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
 
-  '@vercel/rust@36.0.0':
-    resolution: {integrity: sha512-ceB9+O2GmbS8KnuueaZ1L4WUCdCL8hUmPKaCDeXBW7z1L+pkM67NchkC0LlDYnT2Wi7CiZ6oGk76JU4zs93Jdw==}
+  '@vercel/rust@37.0.2':
+    resolution: {integrity: sha512-mXKHmklcj0LAq+HWydpPNj8twgAC0S8VQSXEAfpBWGSpO9Ll1ze4LsWvAkQvXg+iYYAwxJdrkjSLX+kyE0uSiA==}
     peerDependencies:
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
 
-  '@vercel/static-build@37.0.0':
-    resolution: {integrity: sha512-J/nvGwa3rQLR7R/cAfSLwzmshNaZZwyciaTTVXV1sb4ZNfbWz43pSIQlq4kimb8Tb0z68LscUnWKaqz2PePgmA==}
+  '@vercel/static-build@38.0.2':
+    resolution: {integrity: sha512-3gli3yWTZJx8oV9HLHs2TYhKsvP+a8m1+1jhU/KyJrZk16pWG0s5nPysOhh3Nzjj+/zl6lc13UZBuYAFX0ZUQw==}
     peerDependencies:
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
 
-  '@vercel/static-config@3.4.5':
-    resolution: {integrity: sha512-j8hKQOVSuNqcjb05kixrxBYFd3npSCm5nNjQ6nypjYSXAhdgvNI04Qj9Sxp8OnUdaELuTVbl8L4/5bUViBjhiQ==}
+  '@vercel/static-config@3.4.7':
+    resolution: {integrity: sha512-gpiaFa5KSczS1VWoaMRgo38RIh0lXFElREY0L9j7WSLMAIXLlBWeGKoe/Ivoo1fUgY4uhAC0iz47TfhoTUJK2g==}
 
-  '@vercel/vc-native-darwin-arm64@69.1.0':
-    resolution: {integrity: sha512-adWcIkA/MWJh8Py9bWB/DDFI+8dhboAZgfO9y1XFp0NkZAR1qzbmai9nBqUxe+n96fjmLIlwO8zJkVB3D3Takw==}
+  '@vercel/vc-native-darwin-arm64@69.4.0':
+    resolution: {integrity: sha512-3W5+xBtHxfo2Kampuv9TPW28LGHTXcrZ6u35JP7Oh8s8pFAdlgVlfGdX1EAtOU1urSsaehli1FxaUIGdg9fJfg==}
     cpu: [arm64]
     os: [darwin]
 
-  '@vercel/vc-native-darwin-x64@69.1.0':
-    resolution: {integrity: sha512-uYdbizwrQ6E7QeQnRIQ1NRvN5Cpp7KotTI4r+V6KhrGarETcmi7o5Vlq3vBnhdNsbEafsOYijZ+f97P5/MBeHA==}
+  '@vercel/vc-native-darwin-x64@69.4.0':
+    resolution: {integrity: sha512-cQFMen1Yho07M1wXZg2bnPh0P7QuOFIcaIm7pzLzpvNKhzu22k5G2cF6XZ7soWo9Okze9qmBLnh3Qp1AMTXfCg==}
     cpu: [x64]
     os: [darwin]
 
-  '@vercel/vc-native-linux-arm64-musl@69.1.0':
-    resolution: {integrity: sha512-gUQMsXxo2xGwRlbh0wzpztEweSC5QDKDNUUaT0XQYbccbE6zllo0NYeA142U1NRv6nRCIC7ewLX96rvW3Lqg1w==}
+  '@vercel/vc-native-linux-arm64-musl@69.4.0':
+    resolution: {integrity: sha512-Q2FfEf9tJjBzBn5yTfiP8ABiKV18nueQ/K9XYo9gPIcL9x3VwIO0qUdEukYrkHBMM2Xm1dWhA9C1Qan1UQtX4w==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@vercel/vc-native-linux-arm64@69.1.0':
-    resolution: {integrity: sha512-9mALh0HbSgmPkplxgghA9EQJpMqY8faLAfWt1KkkMNy7DEdb383mOnAvMmo07b3FmXrjlRS5UC4ghyOlY5RZwQ==}
+  '@vercel/vc-native-linux-arm64@69.4.0':
+    resolution: {integrity: sha512-kcLLRLamtxYbbgh/np6UgusTfvDhhzphb0Krfe9/qCG4wF0mQ13ifhGILyGvx+lltJiSWtXFWTqveOe60SW25w==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@vercel/vc-native-linux-x64-musl@69.1.0':
-    resolution: {integrity: sha512-RWP7U7ip2FfPcUhAOSB/9l/ZDjs9pVCeqWrwYqrJUjAG7Hi76enKp7dl30g4HvbdIoikO3X+D5Hp1nE3I0Wx1w==}
+  '@vercel/vc-native-linux-x64-musl@69.4.0':
+    resolution: {integrity: sha512-+bD6iKSqmoaP+xIueOEyHJhI+f+TXzvtFP8bwwe13IexSOcw55mcie3z2hmBgRBf96jmIF2/THK77fwjUiIhtQ==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@vercel/vc-native-linux-x64@69.1.0':
-    resolution: {integrity: sha512-vK3UXg+4bQpFyu+qq9WFRBQ0LKW8XC0Nt92jzYjXISjuXcJNWmp+QvBdyw02N6X1V52krUPt+tp4VZeFqK/qLQ==}
+  '@vercel/vc-native-linux-x64@69.4.0':
+    resolution: {integrity: sha512-qloj/bjAnPUQri81VljS+8nej72yJT3SHII7ehfwYoDXgcpTU/adoaSwWZMfcYHoJnc+79x+aSAvZIsbZHH1LQ==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@vercel/vc-native-win32-arm64@69.1.0':
-    resolution: {integrity: sha512-+CMdkx4tRsIluJ7RJ9fINWFPPjcc277Ow7Q/hl1yKRDA4sEkDuRVXfe0BgEbG4a8OUE04ikpkslOHSHsqccO4A==}
+  '@vercel/vc-native-win32-arm64@69.4.0':
+    resolution: {integrity: sha512-fNmmYd98umJmFz79/e9xYRgJcyfdiPMmn6BTNa0J7QO90/9ZWkAPDxu8+Q5Zy++ztXZp2L3fuRDdbSm8fzqpZg==}
     cpu: [arm64]
     os: [win32]
 
-  '@vercel/vc-native-win32-x64@69.1.0':
-    resolution: {integrity: sha512-cwiN2WEWFE6wFAZJtNj3x3Q/uL9NS3+draMqvSQLX5wMMlZjZVA/eCXv+0SdS+ahEY9prBXLgLZhWnoQSzpGZw==}
+  '@vercel/vc-native-win32-x64@69.4.0':
+    resolution: {integrity: sha512-i2ThPW21/wcnsnN6jF8SQJrJ06fFhha3MGo9UlcJEoe9/Sca6o6uqzQwdpPVF6H5s6tz/cMNh3kEs+jjUCxmrw==}
     cpu: [x64]
     os: [win32]
 
@@ -2735,8 +2735,8 @@ packages:
   brace-expansion@1.1.22:
     resolution: {integrity: sha512-CKLDTuSsN0+r1ThM0WkzzBI7dnPI6xEGfa/JnVYIK9JNBA1N1NyPwXVHor//NKD/y3sDxp764sZdLhFK7pH8XQ==}
 
-  brace-expansion@5.1.4:
-    resolution: {integrity: sha512-67xbBmHsLUybwUsV3GakzDq/IcaE7bdwqj3BVasf47RkxthHS8jWUTDVydoODGiIUJbsgqDlII9SAIA83YlfHQ==}
+  brace-expansion@5.1.5:
+    resolution: {integrity: sha512-+yXzsV+RwvCAGqV8W0WILg2cuoFtwpbbgup8JMlffopXf4sr/IJIewUK3tzaoO7oapMGKT4OEBFOh6bvxIy3rA==}
     engines: {node: 20 || >=22}
 
   braces@3.0.3:
@@ -2800,8 +2800,8 @@ packages:
   caniuse-api@1.6.1:
     resolution: {integrity: sha512-SBTl70K0PkDUIebbkXrxWqZlHNs0wRgRD6QZ8guctShjbh63gEPfF+Wj0Yw+75f5Y8tSzqAI/NcisYv/cCah2Q==}
 
-  caniuse-db@1.0.30001833:
-    resolution: {integrity: sha512-7ksbHpis5A56NFTxQ+DwumieC/AME1VPg3JFdU8tIb4xwN4RIlKkQxNe4ElIeVqq3z8RZkiCrj8uj1XbVGbJzQ==}
+  caniuse-db@1.0.30001834:
+    resolution: {integrity: sha512-N6jdU6MRZMQV5+ZbesS6XOd38QwP4X2rd1OY/D/VtDIHe34E23B1Kvemr9o/jZ3BeEcUE0sHIkwbcCqi5xoJsw==}
 
   caseless@0.12.0:
     resolution: {integrity: sha512-4tYFyifaFfGacoiObjJegolkwSU4xQNGbVgUiNYVUxbQ2x2lUsFvY4hVgVzGiIe6WLOPqycWXA40l+PWsxthUw==}
@@ -3014,8 +3014,8 @@ packages:
     resolution: {integrity: sha512-FQN4MRfuJeHf7cBbBMJFXhKSDq+2kAArBlmRBvcvFE5BB1HZKXtSFASDhdlz9zOYwxh8lDdnvmMOe/+5cdoEdg==}
     engines: {node: '>= 0.8'}
 
-  command-exists@1.2.9:
-    resolution: {integrity: sha512-LTQ/SGc+s0Xc0Fu5WaKnR0YiygZkm9eKFvyS+fRsU7/ZWFF8ykFM6Pc9aCVf1+xasOOZpO3BAVgVrKvsqKHV7w==}
+  command-exists@1.2.10:
+    resolution: {integrity: sha512-qPRJhebRvgRYPX/XKYl+s0Em7+uu6uoXC9t/FALyVpfKuuIOi+bQp2Pb4mm0rZEWSUAMTqwjun5pFHVObG7qKA==}
 
   command-line-args@5.1.2:
     resolution: {integrity: sha512-fytTsbndLbl+pPWtS0CxLV3BEWw9wJayB8NnU2cbQqVPsNdYezQeT+uIQv009m+GShnMNyuoBrRo8DTmuTfSCA==}
@@ -3402,8 +3402,8 @@ packages:
   ee-first@1.1.1:
     resolution: {integrity: sha512-WMwm9LhRUo+WUaRN+vRuETqG89IgZphVSNkdFgeb6sS/E4OrDIN7t48CAewSHXc6C8lefD8KKfr5vY61brQlow==}
 
-  electron-to-chromium@1.5.506:
-    resolution: {integrity: sha512-JhFskueBono6E/zOUXtRaCigBZ/jMcHXk5xhm3yIoQxTTSjmtff89uj8JbI7xUxRYuTJ5FhArUlfqF1MkD+wjw==}
+  electron-to-chromium@1.5.508:
+    resolution: {integrity: sha512-DfBuqAC5g5yYB89ZFtyngJbzHHFyM2+P5llLo8NqgMxPAAtbCrZ5JMOu/Jb9Xc8iiXfymzyrz8j7xfM4Zj4JVA==}
 
   elegant-spinner@1.0.1:
     resolution: {integrity: sha512-B+ZM+RXvRqQaAmkMlO/oSe5nMUOaUnyfGYCEHoR8wrXsZR2mA0XVibsxV1bvTwxdRWah1PkQqso2EzhILGHtEQ==}
@@ -3684,8 +3684,8 @@ packages:
   fast-wrap-ansi@0.2.4:
     resolution: {integrity: sha512-JOeD2reFcbgF7Qz7OXH6wZ+BQUGGJYvMBjYl6wGJHhAe2sLahOawXXMYdoV37pGZnjp/RY5d5XFijOgO20CWMw==}
 
-  fastq@1.20.3:
-    resolution: {integrity: sha512-XKv5nnLs6nLF71NgiKJLIZFLkPyIEuOselLG7ujZnGrRfQK8HpvY+WqKhAJUAdLomwVHErVS4LfxFlPq0/FTAw==}
+  fastq@1.20.5:
+    resolution: {integrity: sha512-+dv5giXJKX0KDuv811PTv40wzmuwvan6gane0VJdtiThfHRFUzPIKp+Q9e1kT/oanUDCgj7ppIp8X2E2JWt8KQ==}
 
   fd-slicer@1.1.0:
     resolution: {integrity: sha512-cE1qsB/VwyQozZ+q1dGxR8LBYNZeofhEdUNGSMbQD3Gw2lAzX9Zb3uIU6Ebc/Fmyjo9AWWfnn0AUCHqtevs/8g==}
@@ -3993,8 +3993,8 @@ packages:
     resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
     engines: {node: '>= 0.4'}
 
-  hono@4.13.26:
-    resolution: {integrity: sha512-VHFrQfA69ha3J0bpxZ0P0GgoKVv6vMH6kmhYC5jmWfRrDt3z5GspR7UrCSyDAc63reI9VvsfdWvPUXjzNU3xYQ==}
+  hono@4.13.27:
+    resolution: {integrity: sha512-5C6wX4P3eIpQpE7bLNu5ED904q9OrKPP4DkXBlu/PAW20332ttTi/bbZF9j5PC60g7jkSxe6BOzkB6XLciq2mQ==}
     engines: {node: '>=16.9.0'}
 
   hookified@1.15.1:
@@ -4092,8 +4092,8 @@ packages:
     resolution: {integrity: sha512-hsBTNUqQTDwkWtcdYI2i06Y/nUBEsNEDJKjWdigLvegy8kDuJAS8uRlpkkcQpyEXL0Z/pjDy5HBmMjRCJ2gq+g==}
     engines: {node: '>= 4'}
 
-  ignore@7.0.17:
-    resolution: {integrity: sha512-0c3zcBRlWmcKhcIQWckzkYncJRv5HHB8O32wO/FcWL8DDXWDJgiEF6SX9ThbTv5h/eZ+xJK+VvDjjQ+cQJhp3Q==}
+  ignore@7.0.18:
+    resolution: {integrity: sha512-bI/oTzsM5+A0ZoAToYlhqkGAsbmxf8P2umUxhZXW12h2OzBYmy5BqRITFzd7FIzbS7fK15X4t6JmyzXgzdel+g==}
     engines: {node: '>= 4'}
 
   import-fresh@3.3.1:
@@ -4213,8 +4213,8 @@ packages:
     resolution: {integrity: sha512-i2R6zNFDwgEHJyQUtJEk0XFi1i0dPFn/oqjK3/vPCcDeJvW5NQ83V8QbicfF1SupOaB0h8ntgBC2YiE7dfyctQ==}
     engines: {node: '>=4'}
 
-  is-core-module@2.18.0:
-    resolution: {integrity: sha512-qyax9fgaKOEC4qK8WZn7Q4IcoZC9RC1O1fFxRcRTq/oMMkWT/uXpqpXa12kzWR409zAt1drYN9N9BO26UmBCmw==}
+  is-core-module@2.19.0:
+    resolution: {integrity: sha512-9RFA8t3DI4yJRmG7MC+rbUmT7pRwW+YdIUdHqSmXgsjNdFNRqqWmlZm8iVxqL6SvuGXFK+MUhGZVPa68KUbZHw==}
     engines: {node: '>= 0.4'}
 
   is-decimal@2.0.1:
@@ -4510,8 +4510,8 @@ packages:
   lines-and-columns@1.2.4:
     resolution: {integrity: sha512-7ylylesZQ/PV29jhEDl3Ufjo6ZX7gCqJr5F7PKrqc93v7fzSymt1BpwEU8nAUXs8qzzvqhbjhK5QZg6Mt/HkBg==}
 
-  linkify-it@6.1.1:
-    resolution: {integrity: sha512-4B7ffcyxUpKrsCI6Ddj7Mi2t/qFEJ19jlm6NGczifhnKjEaxYdQuasT3XVUrzuL9vwP4GBP+Vjuz5iPew/ftsg==}
+  linkify-it@6.1.2:
+    resolution: {integrity: sha512-cSnsAHdN6l53Dnq8OWZhivjOtShE/c39QDt891RYmA8KLN9Wt8szHE63V8Z7b2tTADnFnp5/i/Y07DHRzEUnTQ==}
 
   liquid-json@0.3.1:
     resolution: {integrity: sha512-wUayTU8MS827Dam6MxgD72Ui+KOSF+u/eIqpatOtjnvgJ0+mnDq33uC2M7J0tPK+upe/DpUAuK4JUU89iBoNKQ==}
@@ -5636,9 +5636,9 @@ packages:
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
 
-  rollup@4.71.0:
-    resolution: {integrity: sha512-cQt7DdTdN2RZQ7zaGNMh9mJDAo2pP4KoX+WCp7Ud9Cr2I95VQf/WRHBcykiSh2q4lRri8Botoc1hZ1o6hJ17nQ==}
-    engines: {node: '>=18.0.0', npm: '>=8.0.0'}
+  rollup@5.0.2:
+    resolution: {integrity: sha512-n1zwakLed9Cpk/Kh0htFczn95oUzbASrC35QwnJ/EANTIdOGWgpLneypCg2REpxnxmOhTkLNc/+NwlOfexcvVw==}
+    engines: {node: '>=22.22.0', npm: '>=10.9.3'}
     hasBin: true
 
   router@2.3.0:
@@ -6069,8 +6069,8 @@ packages:
     resolution: {integrity: sha512-to/OxuCk5DeVONcjjODT7aeoRq5NIPPlfPc0tNML+wLlnf6u5BcJz97Uukv3pT3jzorkFhUevylkAiBr+ZmV2w==}
     engines: {node: '>=18'}
 
-  tar@8.1.8:
-    resolution: {integrity: sha512-VXHSeNtzzt82VTI7WeGKcCtH1KiYYYcGk6aghfJpVlIlqxzM6TV9oI7cgJede3gEOkUMDHXBQZ8vnvr7ztvSLw==}
+  tar@8.1.9:
+    resolution: {integrity: sha512-Plyss5boVYRxjz6MJKWsEvXdCsIHqIheY/E/ZqbNIbsPhh0IBIvfumnSHzjeZT3tNV3k5+37+YR5sGoFi9ZIBg==}
     engines: {node: '>=22'}
 
   teleport-javascript@1.0.0:
@@ -6340,8 +6340,8 @@ packages:
   vendors@1.0.4:
     resolution: {integrity: sha512-/juG65kTL4Cy2su4P8HjtkTxk6VmJDiOPBufWniqQ6wknac6jNiXS9vU+hO3wgusiyqWlzTbVHi0dyJqRONg3w==}
 
-  vercel@69.1.0:
-    resolution: {integrity: sha512-gGHXvd+HNYMWE/xQUfFkJ7gS/KArCZsyeeoX0yKc0MCyXTkBWQozsvaLhZVyF+eI9xa4IonolqMeFPNg/EVkuQ==}
+  vercel@69.4.0:
+    resolution: {integrity: sha512-ZM0wBGS/XgVs2+0qTawvx5cr2C/kpSTPzKMCccECaIK0K4QFZ1DiNF/TePTm6B1SxEVjURIwnXamMUGIpXJlnA==}
     engines: {node: '>= 22'}
     hasBin: true
 
@@ -6490,8 +6490,8 @@ packages:
     resolution: {integrity: sha512-o50j0JeToy/4K6OZcaQmW6lyXXKhq7csREXcDwk2omFPJEwUNOVtJKvmDr9EI1fAJZUyZcRF7kxGBWmRXudrCQ==}
     engines: {node: '>=6'}
 
-  yargs-parser@22.0.0:
-    resolution: {integrity: sha512-rwu/ClNdSMpkSrUb+d6BRsSkLUq1fmfsY6TOpYzTwvwkg1/NRG85KBy3kq++A8LKQwX6lsu+aWad+2khvuXrqw==}
+  yargs-parser@22.0.1:
+    resolution: {integrity: sha512-gkUDz4TQOR0uDZku22nSnyeaCEpfoKlTKLGH1T5dpNU25rDX185GjC0y2xupfLAX0V+cxwjAoqREmh9XWqv5vQ==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=23}
 
   yargs@14.2.3:
@@ -6546,46 +6546,46 @@ packages:
 
 snapshots:
 
-  '@anthropic-ai/claude-agent-sdk-darwin-arm64@0.3.346':
+  '@anthropic-ai/claude-agent-sdk-darwin-arm64@0.3.349':
     optional: true
 
-  '@anthropic-ai/claude-agent-sdk-darwin-x64@0.3.346':
+  '@anthropic-ai/claude-agent-sdk-darwin-x64@0.3.349':
     optional: true
 
-  '@anthropic-ai/claude-agent-sdk-linux-arm64-musl@0.3.346':
+  '@anthropic-ai/claude-agent-sdk-linux-arm64-musl@0.3.349':
     optional: true
 
-  '@anthropic-ai/claude-agent-sdk-linux-arm64@0.3.346':
+  '@anthropic-ai/claude-agent-sdk-linux-arm64@0.3.349':
     optional: true
 
-  '@anthropic-ai/claude-agent-sdk-linux-x64-musl@0.3.346':
+  '@anthropic-ai/claude-agent-sdk-linux-x64-musl@0.3.349':
     optional: true
 
-  '@anthropic-ai/claude-agent-sdk-linux-x64@0.3.346':
+  '@anthropic-ai/claude-agent-sdk-linux-x64@0.3.349':
     optional: true
 
-  '@anthropic-ai/claude-agent-sdk-win32-arm64@0.3.346':
+  '@anthropic-ai/claude-agent-sdk-win32-arm64@0.3.349':
     optional: true
 
-  '@anthropic-ai/claude-agent-sdk-win32-x64@0.3.346':
+  '@anthropic-ai/claude-agent-sdk-win32-x64@0.3.349':
     optional: true
 
-  '@anthropic-ai/claude-agent-sdk@0.3.346(@anthropic-ai/sdk@1.20.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(supports-color@5.5.0)(zod@4.6.7))(zod@4.6.7)':
+  '@anthropic-ai/claude-agent-sdk@0.3.349(@anthropic-ai/sdk@1.22.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(supports-color@5.5.0)(zod@4.6.7))(zod@4.6.7)':
     dependencies:
-      '@anthropic-ai/sdk': 1.20.0(zod@4.6.7)
+      '@anthropic-ai/sdk': 1.22.0(zod@4.6.7)
       '@modelcontextprotocol/sdk': 1.32.2(supports-color@5.5.0)(zod@4.6.7)
       zod: 4.6.7
     optionalDependencies:
-      '@anthropic-ai/claude-agent-sdk-darwin-arm64': 0.3.346
-      '@anthropic-ai/claude-agent-sdk-darwin-x64': 0.3.346
-      '@anthropic-ai/claude-agent-sdk-linux-arm64': 0.3.346
-      '@anthropic-ai/claude-agent-sdk-linux-arm64-musl': 0.3.346
-      '@anthropic-ai/claude-agent-sdk-linux-x64': 0.3.346
-      '@anthropic-ai/claude-agent-sdk-linux-x64-musl': 0.3.346
-      '@anthropic-ai/claude-agent-sdk-win32-arm64': 0.3.346
-      '@anthropic-ai/claude-agent-sdk-win32-x64': 0.3.346
+      '@anthropic-ai/claude-agent-sdk-darwin-arm64': 0.3.349
+      '@anthropic-ai/claude-agent-sdk-darwin-x64': 0.3.349
+      '@anthropic-ai/claude-agent-sdk-linux-arm64': 0.3.349
+      '@anthropic-ai/claude-agent-sdk-linux-arm64-musl': 0.3.349
+      '@anthropic-ai/claude-agent-sdk-linux-x64': 0.3.349
+      '@anthropic-ai/claude-agent-sdk-linux-x64-musl': 0.3.349
+      '@anthropic-ai/claude-agent-sdk-win32-arm64': 0.3.349
+      '@anthropic-ai/claude-agent-sdk-win32-x64': 0.3.349
 
-  '@anthropic-ai/sdk@1.20.0(zod@4.6.7)':
+  '@anthropic-ai/sdk@1.22.0(zod@4.6.7)':
     dependencies:
       '@opentelemetry/api': 1.10.0
       json-schema-to-ts: 3.1.1
@@ -6599,15 +6599,15 @@ snapshots:
       log-update: 5.0.1
       sisteransi: 1.0.5
 
-  '@babel/code-frame@7.29.17':
+  '@babel/code-frame@7.29.20':
     dependencies:
-      '@babel/helper-validator-identifier': 7.29.17
+      '@babel/helper-validator-identifier': 7.29.20
       js-tokens: 4.0.0
       picocolors: 1.1.1
 
-  '@babel/helper-validator-identifier@7.29.17': {}
+  '@babel/helper-validator-identifier@7.29.20': {}
 
-  '@babel/runtime@7.29.19': {}
+  '@babel/runtime@7.29.20': {}
 
   '@bluwy/giget-core@0.1.7':
     dependencies:
@@ -6633,65 +6633,65 @@ snapshots:
 
   '@cspell/cspell-bundled-dicts@10.7.0':
     dependencies:
-      '@cspell/dict-ada': 4.1.1
-      '@cspell/dict-al': 1.1.1
-      '@cspell/dict-aws': 4.0.17
-      '@cspell/dict-bash': 4.2.3
-      '@cspell/dict-companies': 3.2.14
-      '@cspell/dict-cpp': 7.2.1
-      '@cspell/dict-cryptocurrencies': 5.0.5
-      '@cspell/dict-csharp': 4.0.8
-      '@cspell/dict-css': 4.1.2
-      '@cspell/dict-dart': 2.3.2
-      '@cspell/dict-data-science': 2.0.17
-      '@cspell/dict-django': 4.1.7
-      '@cspell/dict-docker': 1.1.17
-      '@cspell/dict-dotnet': 5.0.15
-      '@cspell/dict-elixir': 4.0.8
-      '@cspell/dict-en-common-misspellings': 2.2.7
-      '@cspell/dict-en-gb-mit': 3.1.32
-      '@cspell/dict-en_us': 4.4.43
-      '@cspell/dict-filetypes': 3.0.18
-      '@cspell/dict-flutter': 1.1.1
-      '@cspell/dict-fonts': 4.0.6
-      '@cspell/dict-fsharp': 1.1.1
-      '@cspell/dict-fullstack': 3.2.9
-      '@cspell/dict-gaming-terms': 1.1.3
-      '@cspell/dict-git': 3.1.1
-      '@cspell/dict-golang': 6.0.30
-      '@cspell/dict-google': 1.0.9
-      '@cspell/dict-haskell': 4.0.6
-      '@cspell/dict-html': 4.0.16
-      '@cspell/dict-html-symbol-entities': 4.0.5
-      '@cspell/dict-java': 5.0.12
-      '@cspell/dict-julia': 1.1.1
-      '@cspell/dict-k8s': 1.0.13
-      '@cspell/dict-kotlin': 1.1.1
-      '@cspell/dict-latex': 5.1.0
-      '@cspell/dict-lorem-ipsum': 4.0.5
-      '@cspell/dict-lua': 4.0.8
-      '@cspell/dict-makefile': 1.0.5
-      '@cspell/dict-markdown': 2.0.18(@cspell/dict-css@4.1.2)(@cspell/dict-html-symbol-entities@4.0.5)(@cspell/dict-html@4.0.16)(@cspell/dict-typescript@3.2.3)
-      '@cspell/dict-monkeyc': 1.1.2
-      '@cspell/dict-node': 5.0.9
-      '@cspell/dict-npm': 5.2.59
-      '@cspell/dict-php': 4.1.3
-      '@cspell/dict-powershell': 5.0.17
-      '@cspell/dict-public-licenses': 2.0.17
-      '@cspell/dict-python': 4.5.4
-      '@cspell/dict-r': 2.1.1
-      '@cspell/dict-ruby': 5.1.4
-      '@cspell/dict-rust': 4.1.2
-      '@cspell/dict-scala': 5.0.11
-      '@cspell/dict-shell': 1.2.0
-      '@cspell/dict-software-terms': 5.4.11
-      '@cspell/dict-sql': 2.2.1
-      '@cspell/dict-svelte': 1.0.7
-      '@cspell/dict-swift': 2.0.6
-      '@cspell/dict-terraform': 1.1.4
-      '@cspell/dict-typescript': 3.2.3
-      '@cspell/dict-vue': 3.0.5
-      '@cspell/dict-zig': 1.0.0
+      '@cspell/dict-ada': 4.1.2
+      '@cspell/dict-al': 1.1.2
+      '@cspell/dict-aws': 4.0.18
+      '@cspell/dict-bash': 4.2.4
+      '@cspell/dict-companies': 3.2.15
+      '@cspell/dict-cpp': 7.2.3
+      '@cspell/dict-cryptocurrencies': 5.0.6
+      '@cspell/dict-csharp': 4.0.9
+      '@cspell/dict-css': 4.1.4
+      '@cspell/dict-dart': 2.3.3
+      '@cspell/dict-data-science': 2.0.18
+      '@cspell/dict-django': 4.1.8
+      '@cspell/dict-docker': 1.1.18
+      '@cspell/dict-dotnet': 5.0.17
+      '@cspell/dict-elixir': 4.0.9
+      '@cspell/dict-en-common-misspellings': 2.2.10
+      '@cspell/dict-en-gb-mit': 3.1.35
+      '@cspell/dict-en_us': 4.4.46
+      '@cspell/dict-filetypes': 3.0.19
+      '@cspell/dict-flutter': 1.1.2
+      '@cspell/dict-fonts': 4.0.7
+      '@cspell/dict-fsharp': 1.1.2
+      '@cspell/dict-fullstack': 3.2.11
+      '@cspell/dict-gaming-terms': 1.1.5
+      '@cspell/dict-git': 3.1.4
+      '@cspell/dict-golang': 6.0.31
+      '@cspell/dict-google': 1.0.10
+      '@cspell/dict-haskell': 4.0.7
+      '@cspell/dict-html': 4.0.17
+      '@cspell/dict-html-symbol-entities': 4.0.6
+      '@cspell/dict-java': 5.0.13
+      '@cspell/dict-julia': 1.1.2
+      '@cspell/dict-k8s': 1.0.14
+      '@cspell/dict-kotlin': 1.1.2
+      '@cspell/dict-latex': 5.1.1
+      '@cspell/dict-lorem-ipsum': 4.0.6
+      '@cspell/dict-lua': 4.0.9
+      '@cspell/dict-makefile': 1.0.6
+      '@cspell/dict-markdown': 2.0.21(@cspell/dict-css@4.1.4)(@cspell/dict-html-symbol-entities@4.0.6)(@cspell/dict-html@4.0.17)(@cspell/dict-typescript@3.2.4)
+      '@cspell/dict-monkeyc': 1.1.3
+      '@cspell/dict-node': 5.0.10
+      '@cspell/dict-npm': 5.2.62
+      '@cspell/dict-php': 4.1.4
+      '@cspell/dict-powershell': 5.0.18
+      '@cspell/dict-public-licenses': 2.0.18
+      '@cspell/dict-python': 4.5.5
+      '@cspell/dict-r': 2.1.2
+      '@cspell/dict-ruby': 5.1.5
+      '@cspell/dict-rust': 4.1.3
+      '@cspell/dict-scala': 5.0.12
+      '@cspell/dict-shell': 1.2.1
+      '@cspell/dict-software-terms': 5.4.16
+      '@cspell/dict-sql': 2.2.2
+      '@cspell/dict-svelte': 1.0.8
+      '@cspell/dict-swift': 2.0.7
+      '@cspell/dict-terraform': 1.1.5
+      '@cspell/dict-typescript': 3.2.4
+      '@cspell/dict-vue': 3.0.6
+      '@cspell/dict-zig': 1.0.1
 
   '@cspell/cspell-json-reporter@10.7.0':
     dependencies:
@@ -6713,132 +6713,132 @@ snapshots:
     dependencies:
       cspell-lib: 10.7.0
 
-  '@cspell/dict-ada@4.1.1': {}
+  '@cspell/dict-ada@4.1.2': {}
 
-  '@cspell/dict-al@1.1.1': {}
+  '@cspell/dict-al@1.1.2': {}
 
-  '@cspell/dict-aws@4.0.17': {}
+  '@cspell/dict-aws@4.0.18': {}
 
-  '@cspell/dict-bash@4.2.3':
+  '@cspell/dict-bash@4.2.4':
     dependencies:
-      '@cspell/dict-shell': 1.2.0
+      '@cspell/dict-shell': 1.2.1
 
-  '@cspell/dict-companies@3.2.14': {}
+  '@cspell/dict-companies@3.2.15': {}
 
-  '@cspell/dict-cpp@7.2.1': {}
+  '@cspell/dict-cpp@7.2.3': {}
 
-  '@cspell/dict-cryptocurrencies@5.0.5': {}
+  '@cspell/dict-cryptocurrencies@5.0.6': {}
 
-  '@cspell/dict-csharp@4.0.8': {}
+  '@cspell/dict-csharp@4.0.9': {}
 
-  '@cspell/dict-css@4.1.2': {}
+  '@cspell/dict-css@4.1.4': {}
 
-  '@cspell/dict-dart@2.3.2': {}
+  '@cspell/dict-dart@2.3.3': {}
 
-  '@cspell/dict-data-science@2.0.17': {}
+  '@cspell/dict-data-science@2.0.18': {}
 
-  '@cspell/dict-django@4.1.7': {}
+  '@cspell/dict-django@4.1.8': {}
 
-  '@cspell/dict-docker@1.1.17': {}
+  '@cspell/dict-docker@1.1.18': {}
 
-  '@cspell/dict-dotnet@5.0.15': {}
+  '@cspell/dict-dotnet@5.0.17': {}
 
-  '@cspell/dict-elixir@4.0.8': {}
+  '@cspell/dict-elixir@4.0.9': {}
 
-  '@cspell/dict-en-common-misspellings@2.2.7': {}
+  '@cspell/dict-en-common-misspellings@2.2.10': {}
 
-  '@cspell/dict-en-gb-mit@3.1.32': {}
+  '@cspell/dict-en-gb-mit@3.1.35': {}
 
-  '@cspell/dict-en_us@4.4.43': {}
+  '@cspell/dict-en_us@4.4.46': {}
 
-  '@cspell/dict-filetypes@3.0.18': {}
+  '@cspell/dict-filetypes@3.0.19': {}
 
-  '@cspell/dict-flutter@1.1.1': {}
+  '@cspell/dict-flutter@1.1.2': {}
 
-  '@cspell/dict-fonts@4.0.6': {}
+  '@cspell/dict-fonts@4.0.7': {}
 
-  '@cspell/dict-fsharp@1.1.1': {}
+  '@cspell/dict-fsharp@1.1.2': {}
 
-  '@cspell/dict-fullstack@3.2.9': {}
+  '@cspell/dict-fullstack@3.2.11': {}
 
-  '@cspell/dict-gaming-terms@1.1.3': {}
+  '@cspell/dict-gaming-terms@1.1.5': {}
 
-  '@cspell/dict-git@3.1.1': {}
+  '@cspell/dict-git@3.1.4': {}
 
-  '@cspell/dict-golang@6.0.30': {}
+  '@cspell/dict-golang@6.0.31': {}
 
-  '@cspell/dict-google@1.0.9': {}
+  '@cspell/dict-google@1.0.10': {}
 
-  '@cspell/dict-haskell@4.0.6': {}
+  '@cspell/dict-haskell@4.0.7': {}
 
-  '@cspell/dict-html-symbol-entities@4.0.5': {}
+  '@cspell/dict-html-symbol-entities@4.0.6': {}
 
-  '@cspell/dict-html@4.0.16': {}
+  '@cspell/dict-html@4.0.17': {}
 
-  '@cspell/dict-java@5.0.12': {}
+  '@cspell/dict-java@5.0.13': {}
 
-  '@cspell/dict-julia@1.1.1': {}
+  '@cspell/dict-julia@1.1.2': {}
 
-  '@cspell/dict-k8s@1.0.13': {}
+  '@cspell/dict-k8s@1.0.14': {}
 
-  '@cspell/dict-kotlin@1.1.1': {}
+  '@cspell/dict-kotlin@1.1.2': {}
 
-  '@cspell/dict-latex@5.1.0': {}
+  '@cspell/dict-latex@5.1.1': {}
 
-  '@cspell/dict-lorem-ipsum@4.0.5': {}
+  '@cspell/dict-lorem-ipsum@4.0.6': {}
 
-  '@cspell/dict-lua@4.0.8': {}
+  '@cspell/dict-lua@4.0.9': {}
 
-  '@cspell/dict-makefile@1.0.5': {}
+  '@cspell/dict-makefile@1.0.6': {}
 
-  '@cspell/dict-markdown@2.0.18(@cspell/dict-css@4.1.2)(@cspell/dict-html-symbol-entities@4.0.5)(@cspell/dict-html@4.0.16)(@cspell/dict-typescript@3.2.3)':
+  '@cspell/dict-markdown@2.0.21(@cspell/dict-css@4.1.4)(@cspell/dict-html-symbol-entities@4.0.6)(@cspell/dict-html@4.0.17)(@cspell/dict-typescript@3.2.4)':
     dependencies:
-      '@cspell/dict-css': 4.1.2
-      '@cspell/dict-html': 4.0.16
-      '@cspell/dict-html-symbol-entities': 4.0.5
-      '@cspell/dict-typescript': 3.2.3
+      '@cspell/dict-css': 4.1.4
+      '@cspell/dict-html': 4.0.17
+      '@cspell/dict-html-symbol-entities': 4.0.6
+      '@cspell/dict-typescript': 3.2.4
 
-  '@cspell/dict-monkeyc@1.1.2': {}
+  '@cspell/dict-monkeyc@1.1.3': {}
 
-  '@cspell/dict-node@5.0.9': {}
+  '@cspell/dict-node@5.0.10': {}
 
-  '@cspell/dict-npm@5.2.59': {}
+  '@cspell/dict-npm@5.2.62': {}
 
-  '@cspell/dict-php@4.1.3': {}
+  '@cspell/dict-php@4.1.4': {}
 
-  '@cspell/dict-powershell@5.0.17': {}
+  '@cspell/dict-powershell@5.0.18': {}
 
-  '@cspell/dict-public-licenses@2.0.17': {}
+  '@cspell/dict-public-licenses@2.0.18': {}
 
-  '@cspell/dict-python@4.5.4':
+  '@cspell/dict-python@4.5.5':
     dependencies:
-      '@cspell/dict-data-science': 2.0.17
+      '@cspell/dict-data-science': 2.0.18
 
-  '@cspell/dict-r@2.1.1': {}
+  '@cspell/dict-r@2.1.2': {}
 
-  '@cspell/dict-ruby@5.1.4': {}
+  '@cspell/dict-ruby@5.1.5': {}
 
-  '@cspell/dict-rust@4.1.2': {}
+  '@cspell/dict-rust@4.1.3': {}
 
-  '@cspell/dict-scala@5.0.11': {}
+  '@cspell/dict-scala@5.0.12': {}
 
-  '@cspell/dict-shell@1.2.0': {}
+  '@cspell/dict-shell@1.2.1': {}
 
-  '@cspell/dict-software-terms@5.4.11': {}
+  '@cspell/dict-software-terms@5.4.16': {}
 
-  '@cspell/dict-sql@2.2.1': {}
+  '@cspell/dict-sql@2.2.2': {}
 
-  '@cspell/dict-svelte@1.0.7': {}
+  '@cspell/dict-svelte@1.0.8': {}
 
-  '@cspell/dict-swift@2.0.6': {}
+  '@cspell/dict-swift@2.0.7': {}
 
-  '@cspell/dict-terraform@1.1.4': {}
+  '@cspell/dict-terraform@1.1.5': {}
 
-  '@cspell/dict-typescript@3.2.3': {}
+  '@cspell/dict-typescript@3.2.4': {}
 
-  '@cspell/dict-vue@3.0.5': {}
+  '@cspell/dict-vue@3.0.6': {}
 
-  '@cspell/dict-zig@1.0.0': {}
+  '@cspell/dict-zig@1.0.1': {}
 
   '@cspell/dynamic-import@10.7.0':
     dependencies:
@@ -6847,7 +6847,7 @@ snapshots:
 
   '@cspell/filetypes@10.7.0':
     dependencies:
-      '@streetsidesoftware/auto-resolve-map': 1.0.1
+      '@streetsidesoftware/auto-resolve-map': 1.0.2
 
   '@cspell/rpc@10.7.0': {}
 
@@ -7047,9 +7047,9 @@ snapshots:
     dependencies:
       '@hapi/hoek': 11.0.7
 
-  '@hono/node-server@2.1.11(hono@4.13.26)':
+  '@hono/node-server@2.1.13(hono@4.13.27)':
     dependencies:
-      hono: 4.13.26
+      hono: 4.13.27
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -7341,7 +7341,7 @@ snapshots:
 
   '@modelcontextprotocol/sdk@1.32.2(supports-color@5.5.0)(zod@4.6.7)':
     dependencies:
-      '@hono/node-server': 2.1.11(hono@4.13.26)
+      '@hono/node-server': 2.1.13(hono@4.13.27)
       ajv: 8.20.0
       ajv-formats: 3.0.1
       content-type: 1.0.5
@@ -7351,7 +7351,7 @@ snapshots:
       eventsource-parser: 3.1.1
       express: 5.3.0(supports-color@5.5.0)
       express-rate-limit: 8.7.6(express@5.3.0(supports-color@5.5.0))(supports-color@5.5.0)
-      hono: 4.13.26
+      hono: 4.13.27
       jose: 6.3.1
       json-schema-typed: 8.0.2
       pkce-challenge: 5.0.2
@@ -7452,7 +7452,7 @@ snapshots:
   '@nodelib/fs.walk@1.2.8':
     dependencies:
       '@nodelib/fs.scandir': 2.1.5
-      fastq: 1.20.3
+      fastq: 1.20.5
 
   '@openai/codex-sdk@0.142.5':
     dependencies:
@@ -7684,9 +7684,9 @@ snapshots:
   '@oxc-transform/binding-win32-x64-msvc@0.111.0':
     optional: true
 
-  '@pencil.dev/cli@0.2.9(@anthropic-ai/sdk@1.20.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(supports-color@5.5.0)(zod@4.6.7))(@types/node@26.6.12)(zod@4.6.7)':
+  '@pencil.dev/cli@0.2.9(@anthropic-ai/sdk@1.22.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(supports-color@5.5.0)(zod@4.6.7))(@types/node@26.6.12)(zod@4.6.7)':
     dependencies:
-      '@anthropic-ai/claude-agent-sdk': 0.3.346(@anthropic-ai/sdk@1.20.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(supports-color@5.5.0)(zod@4.6.7))(zod@4.6.7)
+      '@anthropic-ai/claude-agent-sdk': 0.3.349(@anthropic-ai/sdk@1.22.0(zod@4.6.7))(@modelcontextprotocol/sdk@1.32.2(supports-color@5.5.0)(zod@4.6.7))(zod@4.6.7)
       '@inquirer/prompts': 8.8.2(@types/node@26.6.12)
       '@node-ipc/node-ipc': 11.0.3
       '@openai/codex-sdk': 0.142.5
@@ -7778,91 +7778,91 @@ snapshots:
   '@rolldown/pluginutils@1.0.0-rc.1':
     optional: true
 
-  '@rollup/pluginutils@5.6.1(rollup@4.71.0)':
+  '@rollup/pluginutils@5.6.1(rollup@5.0.2)':
     dependencies:
       '@types/estree': 1.0.11
       estree-walker: 2.0.2
       picomatch: 4.0.7
     optionalDependencies:
-      rollup: 4.71.0
+      rollup: 5.0.2
     optional: true
 
-  '@rollup/rollup-android-arm-eabi@4.71.0':
+  '@rollup/rollup-android-arm-eabi@5.0.2':
     optional: true
 
-  '@rollup/rollup-android-arm64@4.71.0':
+  '@rollup/rollup-android-arm64@5.0.2':
     optional: true
 
-  '@rollup/rollup-android-x64@4.71.0':
+  '@rollup/rollup-android-x64@5.0.2':
     optional: true
 
-  '@rollup/rollup-darwin-arm64@4.71.0':
+  '@rollup/rollup-darwin-arm64@5.0.2':
     optional: true
 
-  '@rollup/rollup-darwin-x64@4.71.0':
+  '@rollup/rollup-darwin-x64@5.0.2':
     optional: true
 
-  '@rollup/rollup-freebsd-arm64@4.71.0':
+  '@rollup/rollup-freebsd-arm64@5.0.2':
     optional: true
 
-  '@rollup/rollup-freebsd-x64@4.71.0':
+  '@rollup/rollup-freebsd-x64@5.0.2':
     optional: true
 
-  '@rollup/rollup-linux-arm-gnueabihf@4.71.0':
+  '@rollup/rollup-linux-arm-gnueabihf@5.0.2':
     optional: true
 
-  '@rollup/rollup-linux-arm-musleabihf@4.71.0':
+  '@rollup/rollup-linux-arm-musleabihf@5.0.2':
     optional: true
 
-  '@rollup/rollup-linux-arm64-gnu@4.71.0':
+  '@rollup/rollup-linux-arm64-gnu@5.0.2':
     optional: true
 
-  '@rollup/rollup-linux-arm64-musl@4.71.0':
+  '@rollup/rollup-linux-arm64-musl@5.0.2':
     optional: true
 
-  '@rollup/rollup-linux-loong64-gnu@4.71.0':
+  '@rollup/rollup-linux-loong64-gnu@5.0.2':
     optional: true
 
-  '@rollup/rollup-linux-loong64-musl@4.71.0':
+  '@rollup/rollup-linux-loong64-musl@5.0.2':
     optional: true
 
-  '@rollup/rollup-linux-ppc64-gnu@4.71.0':
+  '@rollup/rollup-linux-ppc64-gnu@5.0.2':
     optional: true
 
-  '@rollup/rollup-linux-ppc64-musl@4.71.0':
+  '@rollup/rollup-linux-ppc64-musl@5.0.2':
     optional: true
 
-  '@rollup/rollup-linux-riscv64-gnu@4.71.0':
+  '@rollup/rollup-linux-riscv64-gnu@5.0.2':
     optional: true
 
-  '@rollup/rollup-linux-riscv64-musl@4.71.0':
+  '@rollup/rollup-linux-riscv64-musl@5.0.2':
     optional: true
 
-  '@rollup/rollup-linux-s390x-gnu@4.71.0':
+  '@rollup/rollup-linux-s390x-gnu@5.0.2':
     optional: true
 
-  '@rollup/rollup-linux-x64-gnu@4.71.0':
+  '@rollup/rollup-linux-x64-gnu@5.0.2':
     optional: true
 
-  '@rollup/rollup-linux-x64-musl@4.71.0':
+  '@rollup/rollup-linux-x64-musl@5.0.2':
     optional: true
 
-  '@rollup/rollup-openbsd-x64@4.71.0':
+  '@rollup/rollup-openbsd-x64@5.0.2':
     optional: true
 
-  '@rollup/rollup-openharmony-arm64@4.71.0':
+  '@rollup/rollup-openharmony-arm64@5.0.2':
     optional: true
 
-  '@rollup/rollup-win32-arm64-msvc@4.71.0':
+  '@rollup/rollup-win32-arm64-msvc@5.0.2':
     optional: true
 
-  '@rollup/rollup-win32-ia32-msvc@4.71.0':
+  '@rollup/rollup-win32-ia32-msvc@5.0.2':
     optional: true
 
-  '@rollup/rollup-win32-x64-gnu@4.71.0':
+  '@rollup/rollup-win32-x64-gnu@5.0.2':
     optional: true
 
-  '@rollup/rollup-win32-x64-msvc@4.71.0':
+  '@rollup/rollup-win32-x64-msvc@5.0.2':
     optional: true
 
   '@samverschueren/stream-to-observable@0.3.1(rxjs@6.6.7)':
@@ -7917,7 +7917,7 @@ snapshots:
       shelljs: 0.8.5
       yargs: 15.4.1
 
-  '@streetsidesoftware/auto-resolve-map@1.0.1': {}
+  '@streetsidesoftware/auto-resolve-map@1.0.2': {}
 
   '@streetsidesoftware/unindent@1.0.1': {}
 
@@ -7982,11 +7982,11 @@ snapshots:
     dependencies:
       '@types/yargs-parser': 21.0.3
 
-  '@vercel/backends@35.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)':
+  '@vercel/backends@36.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)':
     dependencies:
-      '@vercel/build-utils': 15.13.0
-      '@vercel/nft': 1.11.2(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/static-config': 3.4.5(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
+      '@vercel/build-utils': 15.14.2
+      '@vercel/nft': 1.11.2(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/static-config': 3.4.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
       execa: 3.2.0
       fs-extra: 11.1.0
       get-port: 5.1.1
@@ -8016,15 +8016,15 @@ snapshots:
       undici: 6.29.2
     optional: true
 
-  '@vercel/build-utils@15.13.0':
+  '@vercel/build-utils@15.14.2':
     dependencies:
       cjs-module-lexer: 1.2.3
       es-module-lexer: 1.5.0
     optional: true
 
-  '@vercel/cervel@0.1.106(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)':
+  '@vercel/cervel@0.1.109(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)':
     dependencies:
-      '@vercel/backends': 35.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)
+      '@vercel/backends': 36.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)
     transitivePeerDependencies:
       - '@emnapi/core'
       - '@emnapi/runtime'
@@ -8034,10 +8034,10 @@ snapshots:
       - supports-color
     optional: true
 
-  '@vercel/cli-auth@0.4.5':
+  '@vercel/cli-auth@0.4.7':
     dependencies:
       '@napi-rs/keyring': 1.2.0
-      '@vercel/cli-config': 0.5.1
+      '@vercel/cli-config': 0.6.1
       async-listen: 3.0.0
       open: 8.4.0
       zod: 4.6.7
@@ -8049,7 +8049,7 @@ snapshots:
       zod: 4.1.11
     optional: true
 
-  '@vercel/cli-config@0.5.1':
+  '@vercel/cli-config@0.6.1':
     dependencies:
       xdg-app-paths: 5.1.0
       zod: 4.6.7
@@ -8060,35 +8060,35 @@ snapshots:
       execa: 5.1.1
     optional: true
 
-  '@vercel/cli-support@69.1.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(rollup@4.71.0)(supports-color@5.5.0)':
+  '@vercel/cli-support@69.4.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(rollup@5.0.2)(supports-color@5.5.0)':
     dependencies:
-      '@vercel/backends': 35.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)
+      '@vercel/backends': 36.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)
       '@vercel/blob': 2.9.0
-      '@vercel/build-utils': 15.13.0
-      '@vercel/cli-auth': 0.4.5
-      '@vercel/cli-config': 0.5.1
-      '@vercel/container': 35.0.0(@vercel/build-utils@15.13.0)
+      '@vercel/build-utils': 15.14.2
+      '@vercel/cli-auth': 0.4.7
+      '@vercel/cli-config': 0.6.1
+      '@vercel/container': 36.0.2(@vercel/build-utils@15.14.2)
       '@vercel/detect-agent': 2.0.0
-      '@vercel/elysia': 35.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/express': 35.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/fastify': 35.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)
+      '@vercel/elysia': 36.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/express': 36.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/fastify': 36.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)
       '@vercel/fun': 1.3.6(supports-color@5.5.0)
-      '@vercel/go': 38.0.0(@vercel/build-utils@15.13.0)
-      '@vercel/h3': 35.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/hono': 35.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/hydrogen': 36.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)
-      '@vercel/koa': 35.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/nestjs': 35.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/next': 39.0.0(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/node': 40.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)
+      '@vercel/go': 39.0.2(@vercel/build-utils@15.14.2)
+      '@vercel/h3': 36.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/hono': 36.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/hydrogen': 37.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)
+      '@vercel/koa': 36.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/nestjs': 36.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/next': 40.0.2(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/node': 41.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)
       '@vercel/prepare-flags-definitions': 0.8.0
-      '@vercel/python': 41.0.0(@vercel/build-utils@15.13.0)
-      '@vercel/python-analysis': 0.16.1
-      '@vercel/redwood': 37.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/remix-builder': 40.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/ruby': 37.0.0(@vercel/build-utils@15.13.0)
-      '@vercel/rust': 36.0.0(@vercel/build-utils@15.13.0)
-      '@vercel/static-build': 37.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)
+      '@vercel/python': 42.0.2(@vercel/build-utils@15.14.2)
+      '@vercel/python-analysis': 0.16.3
+      '@vercel/redwood': 38.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/remix-builder': 41.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/ruby': 38.0.2(@vercel/build-utils@15.14.2)
+      '@vercel/rust': 37.0.2(@vercel/build-utils@15.14.2)
+      '@vercel/static-build': 38.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)
       chokidar: 4.0.0
       debug: 4.4.3(supports-color@5.5.0)
       esbuild: 0.27.0
@@ -8108,9 +8108,9 @@ snapshots:
       - supports-color
     optional: true
 
-  '@vercel/container@35.0.0(@vercel/build-utils@15.13.0)':
+  '@vercel/container@36.0.2(@vercel/build-utils@15.14.2)':
     dependencies:
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
       smol-toml: 1.5.2
       tar: 7.5.11
     optional: true
@@ -8118,11 +8118,11 @@ snapshots:
   '@vercel/detect-agent@2.0.0':
     optional: true
 
-  '@vercel/elysia@35.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)':
+  '@vercel/elysia@36.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)':
     dependencies:
-      '@vercel/build-utils': 15.13.0
-      '@vercel/node': 40.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/static-config': 3.4.5(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
+      '@vercel/build-utils': 15.14.2
+      '@vercel/node': 41.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/static-config': 3.4.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
     transitivePeerDependencies:
       - '@emnapi/core'
       - '@emnapi/runtime'
@@ -8131,16 +8131,16 @@ snapshots:
       - supports-color
     optional: true
 
-  '@vercel/error-utils@2.2.2':
+  '@vercel/error-utils@2.2.4':
     optional: true
 
-  '@vercel/express@35.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)':
+  '@vercel/express@36.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)':
     dependencies:
-      '@vercel/build-utils': 15.13.0
-      '@vercel/cervel': 0.1.106(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/nft': 1.11.2(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/node': 40.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/static-config': 3.4.5(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
+      '@vercel/build-utils': 15.14.2
+      '@vercel/cervel': 0.1.109(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/nft': 1.11.2(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/node': 41.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/static-config': 3.4.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
       fs-extra: 11.1.0
       path-to-regexp: 8.3.0
       ts-morph: 12.0.0
@@ -8152,11 +8152,11 @@ snapshots:
       - supports-color
     optional: true
 
-  '@vercel/fastify@35.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)':
+  '@vercel/fastify@36.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)':
     dependencies:
-      '@vercel/build-utils': 15.13.0
-      '@vercel/node': 40.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/static-config': 3.4.5(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
+      '@vercel/build-utils': 15.14.2
+      '@vercel/node': 41.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/static-config': 3.4.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
     transitivePeerDependencies:
       - '@emnapi/core'
       - '@emnapi/runtime'
@@ -8188,30 +8188,30 @@ snapshots:
       - supports-color
     optional: true
 
-  '@vercel/gatsby-plugin-vercel-analytics@1.0.12':
+  '@vercel/gatsby-plugin-vercel-analytics@1.0.14':
     dependencies:
       web-vitals: 0.2.4
     optional: true
 
-  '@vercel/gatsby-plugin-vercel-builder@2.2.98':
+  '@vercel/gatsby-plugin-vercel-builder@2.2.101':
     dependencies:
       '@sinclair/typebox': 0.25.24
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
       esbuild: 0.27.0
       etag: 1.8.1
       fs-extra: 11.1.0
     optional: true
 
-  '@vercel/go@38.0.0(@vercel/build-utils@15.13.0)':
+  '@vercel/go@39.0.2(@vercel/build-utils@15.14.2)':
     dependencies:
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
     optional: true
 
-  '@vercel/h3@35.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)':
+  '@vercel/h3@36.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)':
     dependencies:
-      '@vercel/build-utils': 15.13.0
-      '@vercel/node': 40.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/static-config': 3.4.5(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
+      '@vercel/build-utils': 15.14.2
+      '@vercel/node': 41.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/static-config': 3.4.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
     transitivePeerDependencies:
       - '@emnapi/core'
       - '@emnapi/runtime'
@@ -8220,12 +8220,12 @@ snapshots:
       - supports-color
     optional: true
 
-  '@vercel/hono@35.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)':
+  '@vercel/hono@36.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)':
     dependencies:
-      '@vercel/build-utils': 15.13.0
-      '@vercel/nft': 1.11.2(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/node': 40.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/static-config': 3.4.5(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
+      '@vercel/build-utils': 15.14.2
+      '@vercel/nft': 1.11.2(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/node': 41.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/static-config': 3.4.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
       fs-extra: 11.1.0
       path-to-regexp: 8.3.0
       ts-morph: 12.0.0
@@ -8237,21 +8237,21 @@ snapshots:
       - supports-color
     optional: true
 
-  '@vercel/hydrogen@36.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)':
+  '@vercel/hydrogen@37.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)':
     dependencies:
-      '@vercel/build-utils': 15.13.0
-      '@vercel/static-config': 3.4.5(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
+      '@vercel/build-utils': 15.14.2
+      '@vercel/static-config': 3.4.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
       ts-morph: 12.0.0
     transitivePeerDependencies:
       - '@emnapi/core'
       - '@emnapi/runtime'
     optional: true
 
-  '@vercel/koa@35.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)':
+  '@vercel/koa@36.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)':
     dependencies:
-      '@vercel/build-utils': 15.13.0
-      '@vercel/node': 40.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/static-config': 3.4.5(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
+      '@vercel/build-utils': 15.14.2
+      '@vercel/node': 41.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/static-config': 3.4.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
     transitivePeerDependencies:
       - '@emnapi/core'
       - '@emnapi/runtime'
@@ -8260,11 +8260,11 @@ snapshots:
       - supports-color
     optional: true
 
-  '@vercel/nestjs@35.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)':
+  '@vercel/nestjs@36.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)':
     dependencies:
-      '@vercel/build-utils': 15.13.0
-      '@vercel/node': 40.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/static-config': 3.4.5(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
+      '@vercel/build-utils': 15.14.2
+      '@vercel/node': 41.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/static-config': 3.4.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
     transitivePeerDependencies:
       - '@emnapi/core'
       - '@emnapi/runtime'
@@ -8273,21 +8273,21 @@ snapshots:
       - supports-color
     optional: true
 
-  '@vercel/next@39.0.0(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)':
+  '@vercel/next@40.0.2(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)':
     dependencies:
-      '@vercel/build-utils': 15.13.0
-      '@vercel/container': 35.0.0(@vercel/build-utils@15.13.0)
-      '@vercel/nft': 1.11.2(rollup@4.71.0)(supports-color@5.5.0)
+      '@vercel/build-utils': 15.14.2
+      '@vercel/container': 36.0.2(@vercel/build-utils@15.14.2)
+      '@vercel/nft': 1.11.2(rollup@5.0.2)(supports-color@5.5.0)
     transitivePeerDependencies:
       - encoding
       - rollup
       - supports-color
     optional: true
 
-  '@vercel/nft@1.11.2(rollup@4.71.0)(supports-color@5.5.0)':
+  '@vercel/nft@1.11.2(rollup@5.0.2)(supports-color@5.5.0)':
     dependencies:
       '@mapbox/node-pre-gyp': 2.0.3(supports-color@5.5.0)
-      '@rollup/pluginutils': 5.6.1(rollup@4.71.0)
+      '@rollup/pluginutils': 5.6.1(rollup@5.0.2)
       acorn: 8.19.2
       acorn-import-attributes: 1.9.5(acorn@8.19.2)
       async-sema: 3.1.1
@@ -8304,16 +8304,16 @@ snapshots:
       - supports-color
     optional: true
 
-  '@vercel/node@40.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)':
+  '@vercel/node@41.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)':
     dependencies:
       '@edge-runtime/node-utils': 2.3.0
       '@edge-runtime/primitives': 4.1.0
       '@edge-runtime/vm': 3.2.0
       '@types/node': 22.19.19
-      '@vercel/build-utils': 15.13.0
-      '@vercel/error-utils': 2.2.2
-      '@vercel/nft': 1.11.2(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/static-config': 3.4.5(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
+      '@vercel/build-utils': 15.14.2
+      '@vercel/error-utils': 2.2.4
+      '@vercel/nft': 1.11.2(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/static-config': 3.4.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
       async-listen: 3.0.0
       cjs-module-lexer: 1.2.3
       edge-runtime: 2.5.9
@@ -8346,7 +8346,7 @@ snapshots:
   '@vercel/prepare-flags-definitions@0.8.0':
     optional: true
 
-  '@vercel/python-analysis@0.16.1':
+  '@vercel/python-analysis@0.16.3':
     dependencies:
       '@bytecodealliance/preview2-shim': 0.17.6
       fs-extra: 11.1.1
@@ -8356,17 +8356,17 @@ snapshots:
       zod: 4.6.7
     optional: true
 
-  '@vercel/python@41.0.0(@vercel/build-utils@15.13.0)':
+  '@vercel/python@42.0.2(@vercel/build-utils@15.14.2)':
     dependencies:
-      '@vercel/build-utils': 15.13.0
-      '@vercel/python-analysis': 0.16.1
+      '@vercel/build-utils': 15.14.2
+      '@vercel/python-analysis': 0.16.3
     optional: true
 
-  '@vercel/redwood@37.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)':
+  '@vercel/redwood@38.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)':
     dependencies:
-      '@vercel/build-utils': 15.13.0
-      '@vercel/nft': 1.11.2(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/static-config': 3.4.5(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
+      '@vercel/build-utils': 15.14.2
+      '@vercel/nft': 1.11.2(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/static-config': 3.4.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
       semver: 6.3.1
       ts-morph: 12.0.0
     transitivePeerDependencies:
@@ -8377,12 +8377,12 @@ snapshots:
       - supports-color
     optional: true
 
-  '@vercel/remix-builder@40.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)(rollup@4.71.0)(supports-color@5.5.0)':
+  '@vercel/remix-builder@41.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)(rollup@5.0.2)(supports-color@5.5.0)':
     dependencies:
-      '@vercel/build-utils': 15.13.0
-      '@vercel/error-utils': 2.2.2
-      '@vercel/nft': 1.11.2(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/static-config': 3.4.5(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
+      '@vercel/build-utils': 15.14.2
+      '@vercel/error-utils': 2.2.4
+      '@vercel/nft': 1.11.2(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/static-config': 3.4.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
       path-to-regexp: 6.1.0
       path-to-regexp-updated: path-to-regexp@6.3.0
       ts-morph: 12.0.0
@@ -8394,32 +8394,32 @@ snapshots:
       - supports-color
     optional: true
 
-  '@vercel/ruby@37.0.0(@vercel/build-utils@15.13.0)':
+  '@vercel/ruby@38.0.2(@vercel/build-utils@15.14.2)':
     dependencies:
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
     optional: true
 
-  '@vercel/rust@36.0.0(@vercel/build-utils@15.13.0)':
+  '@vercel/rust@37.0.2(@vercel/build-utils@15.14.2)':
     dependencies:
-      '@vercel/build-utils': 15.13.0
+      '@vercel/build-utils': 15.14.2
       execa: 5.1.1
       get-port: 5.1.1
       smol-toml: 1.5.2
     optional: true
 
-  '@vercel/static-build@37.0.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.13.0)':
+  '@vercel/static-build@38.0.2(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(@vercel/build-utils@15.14.2)':
     dependencies:
-      '@vercel/build-utils': 15.13.0
-      '@vercel/gatsby-plugin-vercel-analytics': 1.0.12
-      '@vercel/gatsby-plugin-vercel-builder': 2.2.98
-      '@vercel/static-config': 3.4.5(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
+      '@vercel/build-utils': 15.14.2
+      '@vercel/gatsby-plugin-vercel-analytics': 1.0.14
+      '@vercel/gatsby-plugin-vercel-builder': 2.2.101
+      '@vercel/static-config': 3.4.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
       ts-morph: 12.0.0
     transitivePeerDependencies:
       - '@emnapi/core'
       - '@emnapi/runtime'
     optional: true
 
-  '@vercel/static-config@3.4.5(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)':
+  '@vercel/static-config@3.4.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)':
     dependencies:
       ajv: 8.6.3
       json-schema-to-ts: 1.6.4
@@ -8430,28 +8430,28 @@ snapshots:
       - '@emnapi/runtime'
     optional: true
 
-  '@vercel/vc-native-darwin-arm64@69.1.0':
+  '@vercel/vc-native-darwin-arm64@69.4.0':
     optional: true
 
-  '@vercel/vc-native-darwin-x64@69.1.0':
+  '@vercel/vc-native-darwin-x64@69.4.0':
     optional: true
 
-  '@vercel/vc-native-linux-arm64-musl@69.1.0':
+  '@vercel/vc-native-linux-arm64-musl@69.4.0':
     optional: true
 
-  '@vercel/vc-native-linux-arm64@69.1.0':
+  '@vercel/vc-native-linux-arm64@69.4.0':
     optional: true
 
-  '@vercel/vc-native-linux-x64-musl@69.1.0':
+  '@vercel/vc-native-linux-x64-musl@69.4.0':
     optional: true
 
-  '@vercel/vc-native-linux-x64@69.1.0':
+  '@vercel/vc-native-linux-x64@69.4.0':
     optional: true
 
-  '@vercel/vc-native-win32-arm64@69.1.0':
+  '@vercel/vc-native-win32-arm64@69.4.0':
     optional: true
 
-  '@vercel/vc-native-win32-x64@69.1.0':
+  '@vercel/vc-native-win32-x64@69.4.0':
     optional: true
 
   '@web/config-loader@0.1.3':
@@ -8676,7 +8676,7 @@ snapshots:
   autoprefixer@6.7.7:
     dependencies:
       browserslist: 1.7.7
-      caniuse-db: 1.0.30001833
+      caniuse-db: 1.0.30001834
       normalize-range: 0.1.2
       num2fraction: 1.3.0
       postcss: 5.2.18
@@ -8766,7 +8766,7 @@ snapshots:
       balanced-match: 1.0.2
       concat-map: 0.0.1
 
-  brace-expansion@5.1.4:
+  brace-expansion@5.1.5:
     dependencies:
       balanced-match: 4.0.4
 
@@ -8780,8 +8780,8 @@ snapshots:
 
   browserslist@1.7.7:
     dependencies:
-      caniuse-db: 1.0.30001833
-      electron-to-chromium: 1.5.506
+      caniuse-db: 1.0.30001834
+      electron-to-chromium: 1.5.508
 
   buffer-crc32@0.2.13:
     optional: true
@@ -8826,11 +8826,11 @@ snapshots:
   caniuse-api@1.6.1:
     dependencies:
       browserslist: 1.7.7
-      caniuse-db: 1.0.30001833
+      caniuse-db: 1.0.30001834
       lodash.memoize: 4.1.2
       lodash.uniq: 4.5.0
 
-  caniuse-db@1.0.30001833: {}
+  caniuse-db@1.0.30001834: {}
 
   caseless@0.12.0: {}
 
@@ -9059,7 +9059,7 @@ snapshots:
     dependencies:
       delayed-stream: 1.0.0
 
-  command-exists@1.2.9: {}
+  command-exists@1.2.10: {}
 
   command-line-args@5.1.2:
     dependencies:
@@ -9197,7 +9197,7 @@ snapshots:
       '@types/is-utf8': 0.2.3
       '@types/uuid': 10.0.0
       chalk: 5.6.2
-      command-exists: 1.2.9
+      command-exists: 1.2.10
       common-tags: 1.8.2
       create-create-app: 7.3.0
       cross-spawn: 7.1.2
@@ -9240,7 +9240,7 @@ snapshots:
       '@cspell/cspell-performance-monitor': 10.7.0
       '@cspell/cspell-pipe': 10.7.0
       '@cspell/cspell-types': 10.7.0
-      '@streetsidesoftware/auto-resolve-map': 1.0.1
+      '@streetsidesoftware/auto-resolve-map': 1.0.2
       cspell-trie-lib: 10.7.0(@cspell/cspell-types@10.7.0)
       fast-equals: 6.4.4
 
@@ -9276,7 +9276,7 @@ snapshots:
       '@cspell/filetypes': 10.7.0
       '@cspell/rpc': 10.7.0
       '@cspell/url': 10.7.0
-      '@streetsidesoftware/auto-resolve-map': 1.0.1
+      '@streetsidesoftware/auto-resolve-map': 1.0.2
       cspell-config-lib: 10.7.0
       cspell-dictionary: 10.7.0
       cspell-glob: 10.7.0
@@ -9542,7 +9542,7 @@ snapshots:
 
   ee-first@1.1.1: {}
 
-  electron-to-chromium@1.5.506: {}
+  electron-to-chromium@1.5.508: {}
 
   elegant-spinner@1.0.1: {}
 
@@ -9909,7 +9909,7 @@ snapshots:
     dependencies:
       fast-string-width: 3.0.2
 
-  fastq@1.20.3:
+  fastq@1.20.5:
     dependencies:
       reusify: 1.1.0
 
@@ -10174,7 +10174,7 @@ snapshots:
     dependencies:
       '@sindresorhus/merge-streams': 2.3.0
       fast-glob: 3.3.3
-      ignore: 7.0.17
+      ignore: 7.0.18
       path-type: 6.0.0
       slash: 5.1.0
       unicorn-magic: 0.3.0
@@ -10242,7 +10242,7 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hono@4.13.26: {}
+  hono@4.13.27: {}
 
   hookified@1.15.1: {}
 
@@ -10350,7 +10350,7 @@ snapshots:
 
   ignore@5.3.2: {}
 
-  ignore@7.0.17: {}
+  ignore@7.0.18: {}
 
   import-fresh@3.3.1:
     dependencies:
@@ -10480,7 +10480,7 @@ snapshots:
   is-buffer@2.0.5:
     optional: true
 
-  is-core-module@2.18.0:
+  is-core-module@2.19.0:
     dependencies:
       hasown: 2.0.4
 
@@ -10657,7 +10657,7 @@ snapshots:
 
   json-schema-to-ts@3.1.1:
     dependencies:
-      '@babel/runtime': 7.29.19
+      '@babel/runtime': 7.29.20
       ts-algebra: 2.0.0
 
   json-schema-traverse@0.4.1: {}
@@ -10717,7 +10717,7 @@ snapshots:
 
   lines-and-columns@1.2.4: {}
 
-  linkify-it@6.1.1:
+  linkify-it@6.1.2:
     dependencies:
       uc.micro: 3.0.0
 
@@ -10839,7 +10839,7 @@ snapshots:
     dependencies:
       argparse: 3.0.4
       entities: 8.1.0
-      linkify-it: 6.1.1
+      linkify-it: 6.1.2
       mdurl: 2.1.0
       punycode.js: 2.3.1
       uc.micro: 3.0.0
@@ -10848,7 +10848,7 @@ snapshots:
     dependencies:
       commander: 15.1.0
       deep-extend: 0.6.0
-      ignore: 7.0.17
+      ignore: 7.0.18
       js-yaml: 5.5.1
       jsonc-parser: 3.3.1
       jsonpointer: 5.0.1
@@ -11134,12 +11134,12 @@ snapshots:
 
   minimatch@10.2.6:
     dependencies:
-      brace-expansion: 5.1.4
+      brace-expansion: 5.1.5
 
   minimatch@11.0.13:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.0
-      brace-expansion: 5.1.4
+      brace-expansion: 5.1.5
 
   minimatch@3.1.5:
     dependencies:
@@ -11259,7 +11259,7 @@ snapshots:
       nopt: 10.0.1
       proc-log: 7.0.0
       semver: 7.8.6
-      tar: 8.1.8
+      tar: 8.1.9
       tinyglobby: 0.2.17
       undici: 8.14.1
       which: 7.0.0
@@ -11392,7 +11392,7 @@ snapshots:
 
   objnest@5.1.1:
     dependencies:
-      '@babel/runtime': 7.29.19
+      '@babel/runtime': 7.29.20
       abind: 1.0.5
       extend: 3.0.2
 
@@ -11597,14 +11597,14 @@ snapshots:
 
   parse-json@5.2.0:
     dependencies:
-      '@babel/code-frame': 7.29.17
+      '@babel/code-frame': 7.29.20
       error-ex: 1.3.4
       json-parse-even-better-errors: 2.3.1
       lines-and-columns: 1.2.4
 
   parse-json@8.3.0:
     dependencies:
-      '@babel/code-frame': 7.29.17
+      '@babel/code-frame': 7.29.20
       index-to-position: 1.2.0
       type-fest: 4.41.0
 
@@ -12142,7 +12142,7 @@ snapshots:
   resolve@1.22.14:
     dependencies:
       es-errors: 1.3.0
-      is-core-module: 2.18.0
+      is-core-module: 2.19.0
       path-parse: 1.0.7
       supports-preserve-symlinks-flag: 1.0.0
 
@@ -12189,37 +12189,34 @@ snapshots:
       - '@emnapi/runtime'
     optional: true
 
-  rollup@4.71.0:
-    dependencies:
-      '@types/estree': 1.0.11
+  rollup@5.0.2:
     optionalDependencies:
-      '@rollup/rollup-android-arm-eabi': 4.71.0
-      '@rollup/rollup-android-arm64': 4.71.0
-      '@rollup/rollup-android-x64': 4.71.0
-      '@rollup/rollup-darwin-arm64': 4.71.0
-      '@rollup/rollup-darwin-x64': 4.71.0
-      '@rollup/rollup-freebsd-arm64': 4.71.0
-      '@rollup/rollup-freebsd-x64': 4.71.0
-      '@rollup/rollup-linux-arm-gnueabihf': 4.71.0
-      '@rollup/rollup-linux-arm-musleabihf': 4.71.0
-      '@rollup/rollup-linux-arm64-gnu': 4.71.0
-      '@rollup/rollup-linux-arm64-musl': 4.71.0
-      '@rollup/rollup-linux-loong64-gnu': 4.71.0
-      '@rollup/rollup-linux-loong64-musl': 4.71.0
-      '@rollup/rollup-linux-ppc64-gnu': 4.71.0
-      '@rollup/rollup-linux-ppc64-musl': 4.71.0
-      '@rollup/rollup-linux-riscv64-gnu': 4.71.0
-      '@rollup/rollup-linux-riscv64-musl': 4.71.0
-      '@rollup/rollup-linux-s390x-gnu': 4.71.0
-      '@rollup/rollup-linux-x64-gnu': 4.71.0
-      '@rollup/rollup-linux-x64-musl': 4.71.0
-      '@rollup/rollup-openbsd-x64': 4.71.0
-      '@rollup/rollup-openharmony-arm64': 4.71.0
-      '@rollup/rollup-win32-arm64-msvc': 4.71.0
-      '@rollup/rollup-win32-ia32-msvc': 4.71.0
-      '@rollup/rollup-win32-x64-gnu': 4.71.0
-      '@rollup/rollup-win32-x64-msvc': 4.71.0
-      fsevents: 2.3.3
+      '@rollup/rollup-android-arm-eabi': 5.0.2
+      '@rollup/rollup-android-arm64': 5.0.2
+      '@rollup/rollup-android-x64': 5.0.2
+      '@rollup/rollup-darwin-arm64': 5.0.2
+      '@rollup/rollup-darwin-x64': 5.0.2
+      '@rollup/rollup-freebsd-arm64': 5.0.2
+      '@rollup/rollup-freebsd-x64': 5.0.2
+      '@rollup/rollup-linux-arm-gnueabihf': 5.0.2
+      '@rollup/rollup-linux-arm-musleabihf': 5.0.2
+      '@rollup/rollup-linux-arm64-gnu': 5.0.2
+      '@rollup/rollup-linux-arm64-musl': 5.0.2
+      '@rollup/rollup-linux-loong64-gnu': 5.0.2
+      '@rollup/rollup-linux-loong64-musl': 5.0.2
+      '@rollup/rollup-linux-ppc64-gnu': 5.0.2
+      '@rollup/rollup-linux-ppc64-musl': 5.0.2
+      '@rollup/rollup-linux-riscv64-gnu': 5.0.2
+      '@rollup/rollup-linux-riscv64-musl': 5.0.2
+      '@rollup/rollup-linux-s390x-gnu': 5.0.2
+      '@rollup/rollup-linux-x64-gnu': 5.0.2
+      '@rollup/rollup-linux-x64-musl': 5.0.2
+      '@rollup/rollup-openbsd-x64': 5.0.2
+      '@rollup/rollup-openharmony-arm64': 5.0.2
+      '@rollup/rollup-win32-arm64-msvc': 5.0.2
+      '@rollup/rollup-win32-ia32-msvc': 5.0.2
+      '@rollup/rollup-win32-x64-gnu': 5.0.2
+      '@rollup/rollup-win32-x64-msvc': 5.0.2
 
   router@2.3.0(supports-color@5.5.0):
     dependencies:
@@ -12725,7 +12722,7 @@ snapshots:
       yallist: 5.0.0
     optional: true
 
-  tar@8.1.8: {}
+  tar@8.1.9: {}
 
   teleport-javascript@1.0.0: {}
 
@@ -12917,7 +12914,7 @@ snapshots:
 
   updtr@4.1.0:
     dependencies:
-      '@babel/runtime': 7.29.19
+      '@babel/runtime': 7.29.20
       ansi-escapes: 4.3.2
       chalk: 4.1.2
       cli-cursor: 3.1.0
@@ -12964,17 +12961,17 @@ snapshots:
 
   vendors@1.0.4: {}
 
-  vercel@69.1.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(rollup@4.71.0)(supports-color@5.5.0):
+  vercel@69.4.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(rollup@5.0.2)(supports-color@5.5.0):
     optionalDependencies:
-      '@vercel/cli-support': 69.1.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(rollup@4.71.0)(supports-color@5.5.0)
-      '@vercel/vc-native-darwin-arm64': 69.1.0
-      '@vercel/vc-native-darwin-x64': 69.1.0
-      '@vercel/vc-native-linux-arm64': 69.1.0
-      '@vercel/vc-native-linux-arm64-musl': 69.1.0
-      '@vercel/vc-native-linux-x64': 69.1.0
-      '@vercel/vc-native-linux-x64-musl': 69.1.0
-      '@vercel/vc-native-win32-arm64': 69.1.0
-      '@vercel/vc-native-win32-x64': 69.1.0
+      '@vercel/cli-support': 69.4.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(rollup@5.0.2)(supports-color@5.5.0)
+      '@vercel/vc-native-darwin-arm64': 69.4.0
+      '@vercel/vc-native-darwin-x64': 69.4.0
+      '@vercel/vc-native-linux-arm64': 69.4.0
+      '@vercel/vc-native-linux-arm64-musl': 69.4.0
+      '@vercel/vc-native-linux-x64': 69.4.0
+      '@vercel/vc-native-linux-x64-musl': 69.4.0
+      '@vercel/vc-native-win32-arm64': 69.4.0
+      '@vercel/vc-native-win32-x64': 69.4.0
     transitivePeerDependencies:
       - '@emnapi/core'
       - '@emnapi/runtime'
@@ -13127,7 +13124,7 @@ snapshots:
       camelcase: 5.3.1
       decamelize: 1.2.0
 
-  yargs-parser@22.0.0: {}
+  yargs-parser@22.0.1: {}
 
   yargs@14.2.3:
     dependencies:
@@ -13164,7 +13161,7 @@ snapshots:
       get-caller-file: 2.0.5
       string-width: 8.3.0
       y18n: 5.0.8
-      yargs-parser: 22.0.0
+      yargs-parser: 22.0.1
 
   yauzl-clone@1.0.4:
     dependencies:
