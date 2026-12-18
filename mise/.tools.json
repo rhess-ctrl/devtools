@@ -40,9 +40,9 @@
   ],
   "fnox": [
     {
-      "version": "1.52.0",
+      "version": "1.53.0",
       "requested_version": "latest",
-      "install_path": "/Users/RHESS/.local/share/mise/installs/fnox/1.52.0",
+      "install_path": "/Users/RHESS/.local/share/mise/installs/fnox/1.53.0",
       "source": {
         "type": "mise.toml",
         "path": "/Users/RHESS/github/eswat2/devtools/mise/config.toml"
@@ -79,9 +79,9 @@
   ],
   "pipx": [
     {
-      "version": "1.21.3",
+      "version": "1.21.5",
       "requested_version": "latest",
-      "install_path": "/Users/RHESS/.local/share/mise/installs/pipx/1.21.3",
+      "install_path": "/Users/RHESS/.local/share/mise/installs/pipx/1.21.5",
       "source": {
         "type": "mise.toml",
         "path": "/Users/RHESS/github/eswat2/devtools/mise/config.toml"
@@ -92,9 +92,9 @@
   ],
   "pixi": [
     {
-      "version": "0.86.0",
+      "version": "0.87.0",
       "requested_version": "latest",
-      "install_path": "/Users/RHESS/.local/share/mise/installs/pixi/0.86.0",
+      "install_path": "/Users/RHESS/.local/share/mise/installs/pixi/0.87.0",
       "source": {
         "type": "mise.toml",
         "path": "/Users/RHESS/github/eswat2/devtools/mise/config.toml"
@@ -184,9 +184,9 @@
   ],
   "uv": [
     {
-      "version": "0.13.15",
+      "version": "0.13.16",
       "requested_version": "latest",
-      "install_path": "/Users/RHESS/.local/share/mise/installs/uv/0.13.15",
+      "install_path": "/Users/RHESS/.local/share/mise/installs/uv/0.13.16",
       "source": {
         "type": "mise.toml",
         "path": "/Users/RHESS/github/eswat2/devtools/mise/config.toml"
